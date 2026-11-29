@@ -1,0 +1,97 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S0d90500d8cae4f30a864b5f51a8f4c91",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173333"
+    },
+    {
+      "key": "variant.v1",
+      "value": "4"
+    },
+    {
+      "key": "variant.v2",
+      "value": "1"
+    },
+    {
+      "key": "variant.v3",
+      "value": "3"
+    },
+    {
+      "key": "variant.v4",
+      "value": "5"
+    },
+    {
+      "key": "variant.v5",
+      "value": "2"
+    },
+    {
+      "key": "basic.mode",
+      "value": "true"
+    },
+    {
+      "key": "basic.source",
+      "value": "Unity 6 (6000.6.6f1, Editor), WiRR2 student-kit/0.1.9, tryb ROS_REPLAY, scena Lab06_DigitalTwin. Źródło: syntetyczny zapis jointstate-replay.csv (joint1, joint2 w radianach, wiadomość co 0,1 s), mapowanie po nazwach joint1→przegub 1, joint2→przegub 2. Bez ROS 2 i bez ROS_LIVE."
+    },
+    {
+      "key": "basic.observation",
+      "value": "Próba 1f5331ffdddb478ba8f9f427b418f4de; 2026-11-29T15:21:04.6750814Z; VALID; tryb: ROS_REPLAY; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=1; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=28.9967403411865 s; errors=0 count; successes=0 count; messages_received=290 count; stale_episodes=0 count; fresh_recoveries=0 count; interarrival_median=100.336074829102 ms; interarrival_p95=107.286071777344 ms; receiver_age_max=0.114341735839844 s; last_message_to_stale=BRAK s; przyczyna braku: Nie zaobserwowano wymaganego zdarzenia REPLAY.; stale_detection_overshoot=BRAK s; przyczyna braku: Nie zaobserwowano wymaganego zdarzenia REPLAY.; first_stale_duration=BRAK s; przyczyna braku: Nie zaobserwowano wymaganego zdarzenia REPLAY.; simulated_gap_duration=BRAK s; przyczyna braku: Nie zaobserwowano wymaganego zdarzenia REPLAY.; resume_to_first_message=BRAK s; przyczyna braku: Nie zaobserwowano wymaganego zdarzenia REPLAY.; rtt=BRAK ms; przyczyna braku: Jednokierunkowy lokalny REPLAY nie mierzy RTT.; source_to_receiver_latency=BRAK ms; przyczyna braku: Czas pliku jest wirtualny i zamrażany podczas przerwy; brak pomiaru transportu.; display_frame_median=4.33799624443054 ms; display_frame_p95=10.6392757035792 ms; \nPróba 8199ac9eb13f4e74be6070fc395ab6b0; 2026-11-29T15:21:41.6140126Z; VALID; tryb: ROS_REPLAY; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=2; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=13.827693939209 s; errors=0 count; successes=0 count; messages_received=124 count; stale_episodes=1 count; fresh_recoveries=1 count; interarrival_median=100.09765625 ms; interarrival_p95=109.698104858398 ms; receiver_age_max=1.60600280761719 s; last_message_to_stale=0.506370544433594 s; stale_detection_overshoot=0.00637054443359375 s; first_stale_duration=1.09963226318359 s; simulated_gap_duration=1.50276184082031 s; resume_to_first_message=0.066131591796875 s; rtt=BRAK ms; przyczyna braku: Jednokierunkowy lokalny REPLAY nie mierzy RTT.; source_to_receiver_latency=BRAK ms; przyczyna braku: Czas pliku jest wirtualny i zamrażany podczas przerwy; brak pomiaru transportu.; display_frame_median=4.8111998476088 ms; display_frame_p95=14.8105213884264 ms; \nPróba cc24a515ae40434c89d56c03c6395884; 2026-11-29T15:22:22.2958478Z; VALID; tryb: ROS_REPLAY; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.25; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=3; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=9.12709045410156 s; errors=0 count; successes=0 count; messages_received=77 count; stale_episodes=1 count; fresh_recoveries=1 count; interarrival_median=100.15869140625 ms; interarrival_p95=108.345031738281 ms; receiver_age_max=1.607421875 s; last_message_to_stale=0.250930786132813 s; stale_detection_overshoot=0.0009307861328125 s; first_stale_duration=1.35649108886719 s; simulated_gap_duration=1.50753784179688 s; resume_to_first_message=0.0778732299804688 s; rtt=BRAK ms; przyczyna braku: Jednokierunkowy lokalny REPLAY nie mierzy RTT.; source_to_receiver_latency=BRAK ms; przyczyna braku: Czas pliku jest wirtualny i zamrażany podczas przerwy; brak pomiaru transportu.; display_frame_median=4.98579954728484 ms; display_frame_p95=15.2014820836484 ms; \nPróba a00d97169ec24d379b7c8752fa3e7d88; 2026-11-29T15:22:45.4851621Z; VALID; tryb: ROS_REPLAY; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.25; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=HIDE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=4; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=6.37913513183594 s; errors=0 count; successes=0 count; messages_received=49 count; stale_episodes=1 count; fresh_recoveries=1 count; interarrival_median=100.479125976563 ms; interarrival_p95=107.637786865234 ms; receiver_age_max=1.61049652099609 s; last_message_to_stale=0.254524230957031 s; stale_detection_overshoot=0.00452423095703125 s; first_stale_duration=1.35597229003906 s; simulated_gap_duration=1.50115966796875 s; resume_to_first_message=0.01873779296875 s; rtt=BRAK ms; przyczyna braku: Jednokierunkowy lokalny REPLAY nie mierzy RTT.; source_to_receiver_latency=BRAK ms; przyczyna braku: Czas pliku jest wirtualny i zamrażany podczas przerwy; brak pomiaru transportu.; display_frame_median=5.30819874256849 ms; display_frame_p95=15.2972240466624 ms; \nPróba ecacdb6203f047c0a557207421a4d74c; 2026-11-29T15:23:18.0897261Z; VALID; tryb: ROS_REPLAY; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=1; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=HIDE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=5; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=5.91835021972656 s; errors=0 count; successes=0 count; messages_received=45 count; stale_episodes=1 count; fresh_recoveries=1 count; interarrival_median=99.700927734375 ms; interarrival_p95=109.287261962891 ms; receiver_age_max=1.61297607421875 s; last_message_to_stale=1.00469970703125 s; stale_detection_overshoot=0.00469970703125 s; first_stale_duration=0.6082763671875 s; simulated_gap_duration=1.50938415527344 s; resume_to_first_message=0.08709716796875 s; rtt=BRAK ms; przyczyna braku: Jednokierunkowy lokalny REPLAY nie mierzy RTT.; source_to_receiver_latency=BRAK ms; przyczyna braku: Czas pliku jest wirtualny i zamrażany podczas przerwy; brak pomiaru transportu.; display_frame_median=5.3453512955457 ms; display_frame_p95=16.1029399372637 ms; \nPróba 84a410d8420d4c429c9fb5306c17f4a7; 2026-11-29T15:23:26.3996743Z; VALID; tryb: ROS_REPLAY; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.25; gap_s=3; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=HIDE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=6; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=8.57040405273438 s; errors=0 count; successes=0 count; messages_received=56 count; stale_episodes=1 count; fresh_recoveries=1 count; interarrival_median=99.761962890625 ms; interarrival_p95=110.031127929688 ms; receiver_age_max=3.10786437988281 s; last_message_to_stale=0.258056640625 s; stale_detection_overshoot=0.008056640625 s; first_stale_duration=2.84980773925781 s; simulated_gap_duration=3.00444030761719 s; resume_to_first_message=0.07611083984375 s; rtt=BRAK ms; przyczyna braku: Jednokierunkowy lokalny REPLAY nie mierzy RTT.; source_to_receiver_latency=BRAK ms; przyczyna braku: Czas pliku jest wirtualny i zamrażany podczas przerwy; brak pomiaru transportu.; display_frame_median=5.75420213863254 ms; display_frame_p95=15.1893619447947 ms; \nPróba 572796cb04cd42339502a52a7fca0819; 2026-11-29T15:23:37.4025711Z; VALID; tryb: ROS_REPLAY; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=1; gap_s=3; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=HIDE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=7; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=6.35453796386719 s; errors=0 count; successes=0 count; messages_received=34 count; stale_episodes=1 count; fresh_recoveries=1 count; interarrival_median=101.654052734375 ms; interarrival_p95=109.3505859375 ms; receiver_age_max=3.0972900390625 s; last_message_to_stale=1.00935363769531 s; stale_detection_overshoot=0.0093536376953125 s; first_stale_duration=2.08793640136719 s; simulated_gap_duration=3.00233459472656 s; resume_to_first_message=0 s; rtt=BRAK ms; przyczyna braku: Jednokierunkowy lokalny REPLAY nie mierzy RTT.; source_to_receiver_latency=BRAK ms; przyczyna braku: Czas pliku jest wirtualny i zamrażany podczas przerwy; brak pomiaru transportu.; display_frame_median=5.74730010703206 ms; display_frame_p95=16.0929910838604 ms; \n"
+    },
+    {
+      "key": "basic.change",
+      "value": "Zmienna niezależna: próg watchdoga STALE i profil przerwy. Próby: 1) ciągły replay, próg 0,5 s; 2) przerwa 1,5 s, próg 0,5 s; 3) przerwa 1,5 s, próg 0,25 s; 4) jw. + reakcja HIDE (ukrycie modelu przy STALE); 5) przerwa 1,5 s, próg 1 s, HIDE; 6) drugi profil: przerwa 3 s, próg 0,25 s, HIDE; 7) przerwa 3 s, próg 1 s, HIDE. Stały zapis, mapowanie przegubów i stanowisko."
+    },
+    {
+      "key": "basic.conclusion",
+      "value": "Mimo płynnego obrazu (mediana 4,3–5,8 ms na klatkę, ok. 200 kl./s) dane po wstrzymaniu strumienia były nieaktualne przez cały czas przerwy (1,5 s; maksymalny wiek danych 1,61 s), a model bez watchdoga pokazywałby zamrożony stan jako aktualny. Odstęp wiadomości ok. 100 ms (p95 ok. 110 ms). STALE wykrywano po 0,506 s przy progu 0,5 s, po 0,251 s przy 0,25 s i po 1,005 s przy 1 s; odzyskanie po wznowieniu 0,02–0,09 s. Strategia progu 0,25 s (2,5× odstęp wiadomości) z ukryciem modelu przy STALE pomaga – wykryła obie przerwy (1,5 s i 3 s, wykrycie 0,251/0,258 s) bez fałszywych alertów poza przerwą (1 epizod STALE na 1 przerwę), lecz przy rzeczywistej sieci z jitterem powyżej 250 ms dawałaby fałszywe alarmy, a próg 1 s zawodzi przy krótkich przerwach: przy przerwie 1,5 s przez 1 s pokazywał nieaktualne dane jako świeże (STALE tylko 0,61 s). Odstęp wiadomości ani czas wykrycia STALE nie są RTT – RTT: brak danych (replay jednokierunkowy)."
+    },
+    {
+      "key": "basic.limits",
+      "value": "Tryb ROS_REPLAY z syntetycznego pliku, nie pomiar rzeczywistego robota ani transportu. RTT i opóźnienie źródło→odbiornik: brak danych (czas pliku jest wirtualny i zatrzymywany podczas przerwy). Fałszywe alerty oceniono tylko na tym zapisie bez jittera sieci. Jedno stanowisko, po jednej próbie na warunek. Identyfikator sesji WiRR2: 8a27b1e00c254a23a5aef7c7dea4fe0d."
+    },
+    {
+      "key": "cp40.latency_ms",
+      "value": ""
+    },
+    {
+      "key": "cp40.jitter_ms",
+      "value": ""
+    },
+    {
+      "key": "cp45.stale_ms",
+      "value": ""
+    },
+    {
+      "key": "cp45.recovery_ms",
+      "value": ""
+    }
+  ],
+  "labNumber": 6,
+  "createdAtUtc": "2026-11-29T15:06:28.0117679Z",
+  "submissionId": "81247ffbfd144fc28cd2f906ab9bb51b",
+  "updatedAtUtc": "2026-11-29T15:35:48.8267360Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173333"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 1,
+    "elapsedSeconds": 0,
+    "lastEventAtUtc": "2026-11-29T15:35:44.2914640Z",
+    "firstEventAtUtc": "2026-11-29T15:35:44.2914640Z",
+    "playModeSeconds": 0,
+    "playModeSessions": 0
+  },
+  "activityTimeline": [
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 6,
+      "timestampUtc": "2026-11-29T15:35:44.2914640Z",
+      "durationSeconds": 0
+    }
+  ]
+}
