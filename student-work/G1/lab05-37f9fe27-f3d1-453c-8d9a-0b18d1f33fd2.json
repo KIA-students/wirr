@@ -1,0 +1,124 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S0d90500d8cae4f30a864b5f51a8f4c91",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173333"
+    },
+    {
+      "key": "variant.v1",
+      "value": "4"
+    },
+    {
+      "key": "variant.v2",
+      "value": "1"
+    },
+    {
+      "key": "variant.v3",
+      "value": "3"
+    },
+    {
+      "key": "variant.v4",
+      "value": "5"
+    },
+    {
+      "key": "variant.v5",
+      "value": "2"
+    },
+    {
+      "key": "table.lab05_benchmark.a1.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.a2.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.a3.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.b1.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.b2.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.b3.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.c1.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.c2.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.c3.fps",
+      "value": ""
+    },
+    {
+      "key": "basic.mode",
+      "value": "true"
+    },
+    {
+      "key": "basic.source",
+      "value": "Unity 6 (6000.6.6f1, Editor), WiRR2 student-kit/0.1.9, tryb DESKTOP_SIM, scena Lab05_CADWorkshop (siatka dydaktyczna procedural-ring/v1, warianty High/Medium/Low; nie konwersja STEP). Benchmark: 2 s rozgrzewki + 8 s pomiaru, trasa kamery radial3-15/v1, 1 materiał, rozdzielczość 1302x612, vsync=0."
+    },
+    {
+      "key": "basic.observation",
+      "value": "Próba a8a666dcf4c9411c998bce2b1acc0b4c; 2026-11-29T15:06:43.4286340Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=radial3-15/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=1; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=10.0013198852539 s; errors=0 count; successes=0 count; frame_median=4.52595297247171 ms; frame_p95=5.7959642726928 ms; frame_samples=1694 count; cad_frame_samples=1694 count; cad_frame_median=4.52595297247171 ms; cad_frame_p95=5.7959642726928 ms; triangles_min=768 count; triangles_max=768 count; triangles_median=768 count; material_slots_min=1 count; material_slots_max=1 count; hole_missing_observed=0 s; hole_missing_time_fraction=0 ratio; gpu_draw_calls=BRAK count; przyczyna braku: Sloty materiałów nie mierzą wywołań GPU; brak licznika renderera.; lod_level_min=0 index; lod_level_max=0 index; lod_transitions=0 count; hole_preserved_all_samples=1 boolean; triangles_final=768 count; hole_preserved_final=1 boolean; \nPróba 6594c547e85a45d099aef977569c98c4; 2026-11-29T15:07:14.5435733Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=1; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=radial3-15/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=2; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=10.0000839233398 s; errors=0 count; successes=0 count; frame_median=4.71469666808844 ms; frame_p95=6.74098087474704 ms; frame_samples=1569 count; cad_frame_samples=1569 count; cad_frame_median=4.71469666808844 ms; cad_frame_p95=6.74098087474704 ms; triangles_min=192 count; triangles_max=192 count; triangles_median=192 count; material_slots_min=1 count; material_slots_max=1 count; hole_missing_observed=0 s; hole_missing_time_fraction=0 ratio; gpu_draw_calls=BRAK count; przyczyna braku: Sloty materiałów nie mierzą wywołań GPU; brak licznika renderera.; lod_level_min=1 index; lod_level_max=1 index; lod_transitions=0 count; hole_preserved_all_samples=1 boolean; triangles_final=192 count; hole_preserved_final=1 boolean; \nPróba 8e4193059b6644ee8f8de93444ba8809; 2026-11-29T15:07:31.6905063Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=2; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=radial3-15/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=3; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=10.0034713745117 s; errors=0 count; successes=0 count; frame_median=4.61424677632749 ms; frame_p95=5.7891656877473 ms; frame_samples=1622 count; cad_frame_samples=1622 count; cad_frame_median=4.61424677632749 ms; cad_frame_p95=5.7891656877473 ms; triangles_min=24 count; triangles_max=24 count; triangles_median=24 count; material_slots_min=1 count; material_slots_max=1 count; hole_missing_observed=8.00419380795211 s; hole_missing_time_fraction=1 ratio; gpu_draw_calls=BRAK count; przyczyna braku: Sloty materiałów nie mierzą wywołań GPU; brak licznika renderera.; lod_level_min=2 index; lod_level_max=2 index; lod_transitions=0 count; hole_preserved_all_samples=0 boolean; triangles_final=24 count; hole_preserved_final=0 boolean; \nPróba a7eee6c21c4b46feb6157c8c60a9a722; 2026-11-29T15:07:48.7517046Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=radial3-15/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=4; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=10.0029449462891 s; errors=0 count; successes=0 count; frame_median=4.75764949806035 ms; frame_p95=5.96487103030085 ms; frame_samples=1572 count; cad_frame_samples=1572 count; cad_frame_median=4.75764949806035 ms; cad_frame_p95=5.96487103030085 ms; triangles_min=768 count; triangles_max=768 count; triangles_median=768 count; material_slots_min=1 count; material_slots_max=1 count; hole_missing_observed=0 s; hole_missing_time_fraction=0 ratio; gpu_draw_calls=BRAK count; przyczyna braku: Sloty materiałów nie mierzą wywołań GPU; brak licznika renderera.; lod_level_min=0 index; lod_level_max=0 index; lod_transitions=0 count; hole_preserved_all_samples=1 boolean; triangles_final=768 count; hole_preserved_final=1 boolean; \nPróba 73dcdb3fe25545e693cfe2fb35b9d0e5; 2026-11-29T15:08:37.9617351Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=True; lod_near_m=6; lod_far_m=10; camera_path=radial3-15/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=5; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=10.0008697509766 s; errors=0 count; successes=0 count; frame_median=4.97769983485341 ms; frame_p95=6.51263734325766 ms; frame_samples=1489 count; cad_frame_samples=1489 count; cad_frame_median=4.97769983485341 ms; cad_frame_p95=6.51263734325766 ms; triangles_min=24 count; triangles_max=768 count; triangles_median=192 count; material_slots_min=1 count; material_slots_max=1 count; hole_missing_observed=3.33652570098639 s; hole_missing_time_fraction=0.416967855201859 ratio; gpu_draw_calls=BRAK count; przyczyna braku: Sloty materiałów nie mierzą wywołań GPU; brak licznika renderera.; lod_level_min=0 index; lod_level_max=2 index; lod_transitions=4 count; hole_preserved_all_samples=0 boolean; triangles_final=768 count; hole_preserved_final=1 boolean; \nPróba e4ad990af0f14f219518ab666482abb2; 2026-11-29T15:09:11.0836414Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=True; lod_near_m=4.0375; lod_far_m=14; camera_path=radial3-15/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=6; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=10.0031585693359 s; errors=0 count; successes=0 count; frame_median=5.19974832423031 ms; frame_p95=7.82494887243956 ms; frame_samples=1406 count; cad_frame_samples=1406 count; cad_frame_median=5.19974832423031 ms; cad_frame_p95=7.82494887243956 ms; triangles_min=24 count; triangles_max=768 count; triangles_median=192 count; material_slots_min=1 count; material_slots_max=1 count; hole_missing_observed=0.667405095417053 s; hole_missing_time_fraction=0.0833437318906633 ratio; gpu_draw_calls=BRAK count; przyczyna braku: Sloty materiałów nie mierzą wywołań GPU; brak licznika renderera.; lod_level_min=0 index; lod_level_max=2 index; lod_transitions=4 count; hole_preserved_all_samples=0 boolean; triangles_final=768 count; hole_preserved_final=1 boolean; \nPróba b97caa5aa2e541b1b31cc7a05c8f7885; 2026-11-29T15:09:34.1125280Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=1; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=True; lod_near_m=4.0375; lod_far_m=14; camera_path=radial3-15/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=7; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=10.0004730224609 s; errors=0 count; successes=0 count; frame_median=5.24314772337675 ms; frame_p95=7.06261058803648 ms; frame_samples=1400 count; cad_frame_samples=1400 count; cad_frame_median=5.24314772337675 ms; cad_frame_p95=7.06261058803648 ms; triangles_min=24 count; triangles_max=192 count; triangles_median=192 count; material_slots_min=1 count; material_slots_max=1 count; hole_missing_observed=3.33996680099517 s; hole_missing_time_fraction=0.41724940144323 ratio; gpu_draw_calls=BRAK count; przyczyna braku: Sloty materiałów nie mierzą wywołań GPU; brak licznika renderera.; lod_level_min=1 index; lod_level_max=2 index; lod_transitions=2 count; hole_preserved_all_samples=0 boolean; triangles_final=192 count; hole_preserved_final=1 boolean; \n"
+    },
+    {
+      "key": "basic.change",
+      "value": "Zmienna niezależna: wariant siatki i próg LOD. Próby: 1) High stały, 2) Medium stały, 3) Low stały, 4) High powtórzony (kontrola), 5) auto LOD, progi domyślne 6/10 m (przed), 6) auto LOD, zmieniono tylko progi na 4,04/14 m (po), 7) te same progi 4,04/14 m przy drugim dystansie kamery (view=1). Stałe: część, skala, oświetlenie, trasa kamery, 1 materiał, stanowisko."
+    },
+    {
+      "key": "basic.conclusion",
+      "value": "Wariant Medium zachowuje otwór montażowy przy koszcie 192 trójkątów (25% High: 768) i medianie czasu klatki 4,72 ms (p95 6,74 ms); High: 768 tr., 4,53 ms (powtórzenie kontrolne 4,76 ms), Low: 24 tr., 4,61 ms, ale otwór utracony przez 100% czasu pomiaru, więc Low nie spełnia funkcji części. Różnice czasu klatki (4,5–4,8 ms) mieszczą się w rozrzucie powtórzenia kontrolnego (~0,2 ms), więc w tej scenie kosztem rozstrzygającym jest liczba trójkątów, nie ms. Automatyczny LOD z progami 6/10 m tracił otwór przez 41,7% czasu trasy (3,34 s); po zmianie wyłącznie progów na 4,04/14 m otwór brakował tylko przez 8,3% (0,67 s) przy medianie 192 trójkątów. Przy drugim dystansie kamery te same progi dały znowu 41,7% czasu bez otworu (LOD 1–2). Granicą uproszczenia jest dystans powyżej ok. 14 m, gdzie LOD przełącza się na Low i otwór znika – wtedy model nie nadaje się do instruktażu montażu tej części."
+    },
+    {
+      "key": "basic.limits",
+      "value": "Tryb DESKTOP_SIM w Edytorze (nie build, nie gogle). Liczba slotów materiałów nie jest pomiarem draw calls (gpu_draw_calls: brak danych). Collider nie był zmieniany razem z LOD. Benchmark nie diagnozuje topologii (normalne, zdegenerowane trójkąty, otwarte granice) – nie deklaruję modelu jako manifold. Jedno stanowisko, po jednej próbie na warunek (High powtórzony jako kontrola). Identyfikator sesji WiRR2: 8a27b1e00c254a23a5aef7c7dea4fe0d."
+    }
+  ],
+  "labNumber": 5,
+  "createdAtUtc": "2026-11-29T15:24:54.9163875Z",
+  "submissionId": "548ed18fb4ec4d52ac00f8c229a27e2e",
+  "updatedAtUtc": "2026-11-29T15:35:21.6872402Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173333"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 2,
+    "elapsedSeconds": 38.004,
+    "lastEventAtUtc": "2026-11-29T15:35:12.2251423Z",
+    "firstEventAtUtc": "2026-11-29T15:34:34.2213172Z",
+    "playModeSeconds": 0,
+    "playModeSessions": 0
+  },
+  "activityTimeline": [
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 5,
+      "timestampUtc": "2026-11-29T15:34:34.2213172Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 5,
+      "timestampUtc": "2026-11-29T15:35:12.2251423Z",
+      "durationSeconds": 0
+    }
+  ]
+}
