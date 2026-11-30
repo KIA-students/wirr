@@ -1,0 +1,171 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S0d90500d8cae4f30a864b5f51a8f4c91",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173333"
+    },
+    {
+      "key": "variant.v1",
+      "value": "4"
+    },
+    {
+      "key": "variant.v2",
+      "value": "1"
+    },
+    {
+      "key": "variant.v3",
+      "value": "3"
+    },
+    {
+      "key": "variant.v4",
+      "value": "5"
+    },
+    {
+      "key": "variant.v5",
+      "value": "2"
+    },
+    {
+      "key": "table.lab07_performance.bezczynność.ms_kl_mediana",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_performance.nominalny.ms_kl_mediana",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_performance.obciążeniowy.ms_kl_mediana",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_risk.r_01.r",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_risk.r_02.r",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_risk.r_03.r",
+      "value": ""
+    },
+    {
+      "key": "cp30.smoke_pass",
+      "value": ""
+    },
+    {
+      "key": "cp30.nv",
+      "value": ""
+    },
+    {
+      "key": "cp40.success_rate",
+      "value": ""
+    },
+    {
+      "key": "cp40.false_activations",
+      "value": ""
+    },
+    {
+      "key": "cp40.assistance",
+      "value": ""
+    },
+    {
+      "key": "cp50.max_risk",
+      "value": ""
+    },
+    {
+      "key": "basic.mode",
+      "value": "true"
+    },
+    {
+      "key": "basic.source",
+      "value": "Unity 6 (6000.6.6f1, Editor), WiRR2 student-kit/0.1.9, tryb DESKTOP_SIM, scena Lab07_Expedition (Ekspedycja XR). Wyzwanie manipulacyjne „Wybór celów PC”: kliknięcie myszą trzech celów w kolejności 1–2–3, limit 90 s, rozdzielczość jak w zapisie prób. Pomiar w aplikacji: ukończenie, pomyłki, czas i czas każdego kroku."
+    },
+    {
+      "key": "basic.observation",
+      "value": "Próba 2466a8ce8b2d4c28a8c615c9ddc40d98; 2026-11-29T18:29:48.2429241Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=1; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=5.81154632568359 s; errors=1 count; successes=3 count; mission_steps_completed=3 count; mission_errors=1 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=3.56967544555664 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=4.04909133911133 s; mission_step_3_attempts=2 count; mission_step_3_errors=1 count; mission_step_3_first_answer_correct=0 boolean; mission_step_3_completed_at=5.81154632568359 s; \nPróba 78d90221895c4cd29143b113156e326b; 2026-11-29T18:30:09.4603542Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=True; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=2; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=10.9090423583984 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=9.54401397705078 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=10.2140808105469 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=10.9090423583984 s; \nPróba b518f25b2c9149fbbc4fc8a23ee8925b; 2026-11-29T18:31:02.2715930Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=True; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=3; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=1.76754760742188 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=0.75640869140625 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=1.19113159179688 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=1.76754760742188 s; \nPróba 04544302842745678e6abf33fa74458c; 2026-11-29T18:31:27.7309330Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=True; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=True; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=4; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=1.26493835449219 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=0.677932739257813 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=0.983673095703125 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=1.26493835449219 s; \nPróba 5deb009da9744fa9b10ad2ce3103da2c; 2026-11-29T18:31:33.8532172Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=True; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=5; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=1.65029907226563 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=0.699874877929688 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=1.13957214355469 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=1.65029907226563 s; \nPróba 4687dd676d0c44f89ea80319bde12b37; 2026-11-29T18:32:24.4153849Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=True; technique=0; template=1; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=True; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=6; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=2.33349609375 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=1.23873901367188 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=1.79222106933594 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=2.33349609375 s; \nPróba df8082892200419789bec89c4ecdd52e; 2026-11-29T18:32:31.6580895Z; FAILED; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=True; technique=0; template=2; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=True; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=7; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; przyczyna: Próba przerwana przez użytkownika lub zmianę sceny.; elapsed=9.53443908691406 s; errors=0 count; successes=0 count; mission_steps_completed=0 count; mission_errors=0 count; mission_successes=0 count; mission_timed_out=0 boolean; mission_goal_achieved=0 boolean; mission_step_1_attempts=0 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=BRAK boolean; przyczyna braku: Brak zakończonego kroku.; mission_step_1_completed_at=BRAK s; przyczyna braku: Brak zakończonego kroku.; mission_step_2_attempts=0 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=BRAK boolean; przyczyna braku: Brak zakończonego kroku.; mission_step_2_completed_at=BRAK s; przyczyna braku: Brak zakończonego kroku.; mission_step_3_attempts=0 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=BRAK boolean; przyczyna braku: Brak zakończonego kroku.; mission_step_3_completed_at=BRAK s; przyczyna braku: Brak zakończonego kroku.; \nPróba 863dc77d180e4fd58a457e9beb40ffdc; 2026-11-29T18:32:50.3162298Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: HUMAN; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=True; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=True; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=8; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=1.56449890136719 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=0.559600830078125 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=0.985275268554688 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=1.56449890136719 s; \nPróba 6ecd9fd102da47e29b09b334399d92a4; 2026-11-29T18:32:55.1741708Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: GUEST_SIM; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=True; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=True; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=9; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=3.01239013671875 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=BRAK s; przyczyna braku: GUEST_SIM nie mierzy czasu wykonania człowieka.; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=BRAK s; przyczyna braku: GUEST_SIM nie mierzy czasu wykonania człowieka.; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=BRAK s; przyczyna braku: GUEST_SIM nie mierzy czasu wykonania człowieka.; \nPróba 144933393f8040c2aeb38e5707132fd8; 2026-11-29T18:33:24.8422047Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=True; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=10; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=1.69235229492188 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=0.65264892578125 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=1.15097045898438 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=1.69235229492188 s; \nPróba dc2616d4f7614604ac6479e3b547780b; 2026-11-29T18:33:28.3048718Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=True; technique=0; template=1; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=11; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=1.54318237304688 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=0.685302734375 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=1.1357421875 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=1.54318237304688 s; \nPróba 94b1fe5fac2d425cafd6deb16f148d77; 2026-11-29T18:33:33.0955368Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=1; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=12; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=1.78045654296875 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=0.884246826171875 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=1.33633422851563 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=1.78045654296875 s; \nPróba 3fcebbdfbd544b49bd4e787cc8c3ebcb; 2026-11-29T18:33:40.0248744Z; VALID; tryb: DESKTOP_SIM; uczestnictwo: SOLO; warunki: variant=0; view=0; objects=10; shadows=True; physics=False; highlight=False; technique=0; template=0; watchdog_s=0.5; gap_s=1.5; training=False; resolution=1302x612; vsync=0; fps_limit=-1; seed=2718; environment=Editor; large_targets=False; demonstration=False; auto_distance_lod=False; lod_near_m=6; lod_far_m=10; camera_path=baseline/v1; input_technique=not_applicable; cycles_required=0; cycle_timeout_s=0; anchor_relocalize=False; anchor_fail_recovery=False; anchor_model=not_applicable; depth_tolerance_m=0; dim_light=False; label_fault=True; ray_claim_fault=True; depth_source=not_applicable; cad_materials=1; cad_source=procedural-ring/v1; stale_visualization=FREEZE; replay_clock=paused-source/1; mission_protocol=desktop-three-steps/1; trial_ordinal=13; studio_protocol=desktop-studio/1; guest_profile=0; audience=student rozpoczynający zadanie; purpose=samodzielne wykonanie trzech kroków; limit_hypothesis=większy dystans może utrudnić odczyt; reference_trial=none; elapsed=1.79730224609375 s; errors=0 count; successes=3 count; mission_steps_completed=3 count; mission_errors=0 count; mission_successes=3 count; mission_timed_out=0 boolean; mission_goal_achieved=1 boolean; mission_step_1_attempts=1 count; mission_step_1_errors=0 count; mission_step_1_first_answer_correct=1 boolean; mission_step_1_completed_at=0.796234130859375 s; mission_step_2_attempts=1 count; mission_step_2_errors=0 count; mission_step_2_first_answer_correct=1 boolean; mission_step_2_completed_at=1.30679321289063 s; mission_step_3_attempts=1 count; mission_step_3_errors=0 count; mission_step_3_first_answer_correct=1 boolean; mission_step_3_completed_at=1.79730224609375 s; \n"
+    },
+    {
+      "key": "basic.change",
+      "value": "Zmienna niezależna: podświetlenie celu (moduł 1), przy stałym celu, dystansie, pozycji startowej i sterowaniu myszą. Kolejność prób (szablon Wybór celów PC, SOLO, warunek bazowy): 1) A bez podświetlenia; 2) B z podświetleniem; 3) B powtórzone; 4) własne ustawienie: podświetlenie + większe cele (moduł 2, osobny czynnik – rozmiar); 5) większe cele bez podświetlenia; 10) B z podświetleniem; 13) A bez podświetlenia (kontrola uczenia się). Dodatkowo: 6, 11, 12) szablon Przejścia punktowe z/bez podświetlenia; 7) Odczyt stanu – przerwana (FAILED, zachowana); 8) HUMAN; 9) GUEST_SIM."
+    },
+    {
+      "key": "basic.conclusion",
+      "value": "Zmiana podświetlenia celu wpłynęła na liczbę pomyłek, ale nie da się jej oddzielić od uczenia się: w pierwszej próbie A (bez podświetlenia) zadanie ukończono w 5,81 s z 1 pomyłką (krok 3), pierwsza próba B (z podświetleniem) trwała 10,91 s bez pomyłek, a powtórzenie B 1,77 s bez pomyłek. Kontrolna próba A na końcu serii dała 1,80 s i 0 pomyłek, a B w tym samym momencie 1,69 s – po nauczeniu się zadania różnica wynosi tylko ok. 0,1 s. Duży spadek czasu (5,8 s → 1,8 s) wynika więc głównie z uczenia się, a podświetlenie usunęło jedynie pomyłkę w kroku 3 pierwszej próby. Własne ustawienie (podświetlenie + większe cele) dało najkrótszy czas 1,26 s bez pomyłek, ale zmienia też rozmiar celu, więc to osobny czynnik (same większe cele: 1,65 s). Wszystkie próby VALID zakończyły się poprawnym umieszczeniem (3/3 kroki). Podświetlenie może nie pomóc u osoby, która zna już kolejność celów, albo przy niskim kontraście żółtego wyróżnienia względem tła – kontrpróby na drugim tle/widoku nie wykonano, więc tego ograniczenia nie potwierdzono pomiarem."
+    },
+    {
+      "key": "basic.limits",
+      "value": "Jedna osoba, jedno zadanie, Editor na PC (mysz) – wynik nie uogólnia się na innych użytkowników ani na XR. Porównanie A/B obciążone efektem uczenia się (ta sama osoba, kolejne próby). Etap 5.0 (drugie przygotowane tło/widok) nie został wykonany – brak danych. Próba 7 (Odczyt stanu) przerwana i zachowana jako FAILED. Próba 9 to GUEST_SIM (scenariusz, nie człowiek). Identyfikator sesji WiRR2: 5d6acc0adf6f4aadbd70e34765096be1."
+    }
+  ],
+  "labNumber": 7,
+  "createdAtUtc": "2026-11-29T18:22:46.9688364Z",
+  "submissionId": "85d8cd1930ff4ec8be58bbd4a174e780",
+  "updatedAtUtc": "2026-11-29T19:03:50.8422843Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173333"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 7,
+    "elapsedSeconds": 2278.345,
+    "lastEventAtUtc": "2026-11-29T19:03:12.9446281Z",
+    "firstEventAtUtc": "2026-11-29T18:25:14.5996663Z",
+    "playModeSeconds": 2033.619,
+    "playModeSessions": 2
+  },
+  "activityTimeline": [
+    {
+      "result": "ok",
+      "eventName": "lab_selected",
+      "labNumber": 7,
+      "timestampUtc": "2026-11-29T18:25:14.5996663Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=4;warnings=1",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-11-29T18:25:58.7859699Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 7,
+      "timestampUtc": "2026-11-29T18:28:51.5151276Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 7,
+      "timestampUtc": "2026-11-29T18:36:45.2211979Z",
+      "durationSeconds": 473.705
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 7,
+      "timestampUtc": "2026-11-29T18:37:00.4106374Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 7,
+      "timestampUtc": "2026-11-29T19:03:00.3248095Z",
+      "durationSeconds": 1559.914
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 7,
+      "timestampUtc": "2026-11-29T19:03:12.9446281Z",
+      "durationSeconds": 0
+    }
+  ]
+}
