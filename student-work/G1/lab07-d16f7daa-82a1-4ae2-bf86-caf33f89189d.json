@@ -1,0 +1,425 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "Sa31a6570902b412f8bf1305e94ebf0e2",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173371"
+    },
+    {
+      "key": "variant.v1",
+      "value": "2"
+    },
+    {
+      "key": "variant.v2",
+      "value": "4"
+    },
+    {
+      "key": "variant.v3",
+      "value": "1"
+    },
+    {
+      "key": "variant.v4",
+      "value": "3"
+    },
+    {
+      "key": "variant.v5",
+      "value": "5"
+    },
+    {
+      "key": "table.lab07_performance.bezczynność.ms_kl_mediana",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_performance.nominalny.ms_kl_mediana",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_performance.obciążeniowy.ms_kl_mediana",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_risk.r_01.r",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_risk.r_02.r",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_risk.r_03.r",
+      "value": ""
+    },
+    {
+      "key": "cp30.smoke_pass",
+      "value": "4"
+    },
+    {
+      "key": "cp30.nv",
+      "value": "1"
+    },
+    {
+      "key": "cp40.success_rate",
+      "value": ""
+    },
+    {
+      "key": "cp40.false_activations",
+      "value": ""
+    },
+    {
+      "key": "cp40.assistance",
+      "value": ""
+    },
+    {
+      "key": "cp50.max_risk",
+      "value": ""
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_01_uruchomienie.blokujące",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_01_uruchomienie.kryterium",
+      "value": "Scena Lab07_Acceptance.unity otwiera się i startuje w Play Mode bez błędów krytycznych w Console, ma dokładnie 1 aktywną kamerę w XR Origin i reaguje na wejście."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_01_uruchomienie.źródło_uzasadnienie",
+      "value": "Krok 1 i Krok 3 instrukcji Lab 07 (test dymny)"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_02_funkcjonalność.kryterium",
+      "value": "Sekwencja interakcji z wariantu v1=2 (chwyt bezpośredni Module_A, odłożenie do Socket_A, ray i akcja UI) przechodzi w 3 próbach przy 0 nieudanych aktywacjach; bliźniak odwzorowuje ruch RRBot."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_02_funkcjonalność.źródło_uzasadnienie",
+      "value": "Krok 4 i Eksperyment 1 (v1=2) oraz kontrakty Lab 1–6"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_02_funkcjonalność.blokujące",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_03_wydajność.blokujące",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_03_wydajność.kryterium",
+      "value": "Mediana czasu klatki w 3 próbach (po 20 s rozgrzewki) nie przekracza budżetu odświeżania targetu (T_budget = 1000 / f ms, np. <= 16.67 ms dla 60 Hz)."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_03_wydajność.źródło_uzasadnienie",
+      "value": "Sekcja 12 i Krok 6 instrukcji Lab 07"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_04_stabilność.kryterium",
+      "value": "Alokowana pamięć (AllocatedMemoryMb) stabilizuje się po rozgrzewce i nie wykazuje stałego trendu wzrostowego po powtórzeniu scenariusza obciążeniowego."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_04_stabilność.źródło_uzasadnienie",
+      "value": "Sekcja 13 i Krok 6 instrukcji Lab 07"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_04_stabilność.blokujące",
+      "value": "nie"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_05_użyteczność.blokujące",
+      "value": "nie"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_06_bezpieczeństwo.blokujące",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_05_użyteczność.kryterium",
+      "value": "Tester wykonuje 3 scenariusze użytkownika bez podpowiedzi prowadzącego, przy liczbie błędnych aktywacji <= 1 na scenariusz."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_05_użyteczność.źródło_uzasadnienie",
+      "value": "Sekcja 14 i Krok 7 instrukcji Lab 07"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_06_bezpieczeństwo.źródło_uzasadnienie",
+      "value": "Sekcja 15 i Krok 8 instrukcji Lab 07 oraz Lab 06"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_06_bezpieczeństwo.kryterium",
+      "value": "Po zatrzymaniu publikacji /joint_states bliźniak przechodzi w stan STALE w czasie <= 500 ms i zatrzymuje aktualizację ruchu modelu."
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.warunek",
+      "value": "Uruchomienie sceny Lab07_Acceptance.unity i kontrola Console"
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.oczekiwany",
+      "value": "Brak błędów krytycznych (Error/Exception) po starcie Play Mode"
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.rzeczywisty",
+      "value": "Scena uruchomiona poprawnie, 0 błędów krytycznych w Console"
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.status_pass_fail_nv",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.dowód",
+      "value": "evidence/lab07/SM-01-console.png"
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.warunek",
+      "value": "Konfiguracja kamery i XR Origin"
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.oczekiwany",
+      "value": "Dokładnie 1 aktywna kamera wewnątrz skonfigurowanego XR Origin"
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.rzeczywisty",
+      "value": "Aktywna wyłącznie 1 kamera (Main Camera w XR Origin)"
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.status_pass_fail_nv",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.dowód",
+      "value": "evidence/lab07/SM-02-xrorigin.png"
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.dowód",
+      "value": "evidence/lab07/SM-03-input.png"
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.dowód",
+      "value": "evidence/lab07/SM-04-ar-nv.png"
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.dowód",
+      "value": "evidence/lab07/SM-05-ros2-twin.png"
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.status_pass_fail_nv",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.status_pass_fail_nv",
+      "value": "NV"
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.status_pass_fail_nv",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.rzeczywisty",
+      "value": "Połączenie TCP (port 10000) aktywne, RRBot odtwarza ruch joint1/joint2"
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.rzeczywisty",
+      "value": "Brak fizycznego urządzenia AR na stanowisku PC (oznaczono NV)"
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.rzeczywisty",
+      "value": "Wejście reaguje poprawnie na ruch i aktywację obiektu testowego"
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.oczekiwany",
+      "value": "Aktywny temat /joint_states i aktualizacja pozy RRBot w stanie LIVE"
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.oczekiwany",
+      "value": "Poprawna inicjalizacja ARSession na urządzeniu AR"
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.oczekiwany",
+      "value": "Kontrolery lub symulator XR reagują na ruch i akcję wyboru"
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.warunek",
+      "value": "Przepływ Gazebo – ROS 2 – Endpoint – Unity"
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.warunek",
+      "value": "Inicjalizacja managerów AR (jeśli używane)"
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.warunek",
+      "value": "Reakcja systemu wejścia (Input System / XRI)"
+    },
+    {
+      "key": "table.lab07_functional.lab_1.funkcja_kontrakt",
+      "value": "XR Origin, skala 1:1 (Cube_1m), osie i baseline PC"
+    },
+    {
+      "key": "table.lab07_functional.lab_1.procedura",
+      "value": "Kontrola skali XR Origin oraz wymiaru wzorcowego Cube_1m na pozycji (0, 0.5, 2) w scenie bazowej"
+    },
+    {
+      "key": "table.lab07_functional.lab_1.oczekiwany",
+      "value": "XR Origin w skali (1, 1, 1), bok Cube_1m równy 1.00 m, brak błędów w Console"
+    },
+    {
+      "key": "table.lab07_functional.lab_1.rzeczywisty",
+      "value": "Skala XR Origin równa (1, 1, 1), wymiar Cube_1m potwierdzony jako 1.00 m"
+    },
+    {
+      "key": "table.lab07_functional.lab_1.status",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_functional.lab_1.dowód",
+      "value": "evidence/lab07/LAB01-scale-baseline.png"
+    },
+    {
+      "key": "table.lab07_functional.lab_2.funkcja_kontrakt",
+      "value": "Chwyt bezpośredni (Module_A), Socket_A, ray i akcja UI (v1=2)"
+    },
+    {
+      "key": "table.lab07_functional.lab_2.procedura",
+      "value": "3 powtórzenia sekwencji: chwyt Module_A, osadzenie w Socket_A, wskazanie rayem panelu World Space i kliknięcie Potwierdź alarm"
+    },
+    {
+      "key": "table.lab07_functional.lab_2.oczekiwany",
+      "value": "3/3 próby zakończone przejściem do stanu Completed, 0 nieudanych aktywacji"
+    },
+    {
+      "key": "table.lab07_functional.lab_2.rzeczywisty",
+      "value": "Próby 1–3 zakończone sukcesem (0 błędów chwytu, gniazda i UI w logu LAB02_RESULT)"
+    },
+    {
+      "key": "table.lab07_functional.lab_2.status",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_functional.lab_2.dowód",
+      "value": "evidence/lab07/LAB02-interaction-v1.png"
+    },
+    {
+      "key": "table.lab07_functional.lab_3.funkcja_kontrakt",
+      "value": "Rejestracja AR (RegistrationTarget O-X 0.30 m) i kotwica sesyjna"
+    },
+    {
+      "key": "table.lab07_functional.lab_3.procedura",
+      "value": "Uruchomienie sesji ARCore, detekcja płaszczyzny poziomej i rejestracja dwupunktowa punktów P1–P3"
+    },
+    {
+      "key": "table.lab07_functional.lab_3.oczekiwany",
+      "value": "ARSession.state = SessionTracking oraz powtarzalna rejestracja na płaszczyźnie"
+    },
+    {
+      "key": "table.lab07_functional.lab_3.rzeczywisty",
+      "value": "Brak fizycznego telefonu z ARCore na stanowisku PC (UNITY_EDITOR/REPLAY — oznaczono NV)"
+    },
+    {
+      "key": "table.lab07_functional.lab_3.status",
+      "value": "NV"
+    },
+    {
+      "key": "table.lab07_functional.lab_3.dowód",
+      "value": "evidence/lab07/LAB03-ar-nv.txt"
+    },
+    {
+      "key": "table.lab07_functional.lab_4.funkcja_kontrakt",
+      "value": "Okluzja AROcclusionManager (Smoothed), TrackableType.Depth i światło"
+    },
+    {
+      "key": "table.lab07_functional.lab_4.procedura",
+      "value": "Weryfikacja dostępności Environment Depth, okluzji przeszkodą oraz trybów LightEstimationController"
+    },
+    {
+      "key": "table.lab07_functional.lab_4.oczekiwany",
+      "value": "Pozyskiwanie klatek głębi (DepthDiagnostics) i zasłanianie modelu przez przeszkodę"
+    },
+    {
+      "key": "table.lab07_functional.lab_4.rzeczywisty",
+      "value": "Brak urządzenia z Depth API na stanowisku PC (UNITY_EDITOR/REPLAY — oznaczono NV)"
+    },
+    {
+      "key": "table.lab07_functional.lab_4.status",
+      "value": "NV"
+    },
+    {
+      "key": "table.lab07_functional.lab_4.dowód",
+      "value": "evidence/lab07/LAB04-mr-nv.txt"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.funkcja_kontrakt",
+      "value": "Model CAD (makerbeam_bracket_90degree) i poziomy LOD0–LOD2"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.procedura",
+      "value": "Audyt topologii i wymiarów (0.030×0.030×0.002 m) oraz kontrola przełączania LOD Group"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.oczekiwany",
+      "value": "Zachowana skala 1:1, brak błędów non-manifold i poprawne przełączanie LOD0/LOD1/LOD2"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.rzeczywisty",
+      "value": "Wymiary i otwory montażowe zachowane, LOD0 (1864 tri) / LOD1 / LOD2 przełączają się poprawnie"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.status",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.dowód",
+      "value": "evidence/lab07/LAB05-cad-lod.png"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.funkcja_kontrakt",
+      "value": "Bliźniak cyfrowy Gazebo -> ROS 2 -> Unity (RRBot)"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.procedura",
+      "value": "Wysłanie zadanych pozycji na /forward_position_controller/commands i kontrola stanu LIVE"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.oczekiwany",
+      "value": "Zgodność kątów joint1/joint2 z /joint_states oraz wskaźnik w stanie LIVE"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.rzeczywisty",
+      "value": "Pozycje [0.5, -0.5], [-0.7, 0.3] i [0.0, 0.0] zgodne z Gazebo, aktywny stan LIVE"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.status",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.dowód",
+      "value": "evidence/lab07/LAB06-digital-twin.png"
+    },
+    {
+      "key": "cp30.blocking_fail",
+      "value": "0"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "Przed testami zapisano 6 mierzalnych kryteriów akceptacji (AC-01–AC-06), w tym 4 blokujące. W teście dymnym zaliczono 4 z 5 kontroli (SM-01, SM-02, SM-03, SM-05 — PASS, 0 błędów blokujących), natomiast inicjalizację AR (SM-04) oznaczono jako NV ze względu na pracę na stanowisku PC bez fizycznego telefonu z ARCore. W macierzy funkcjonalnej potwierdzono spełnienie kontraktów dla Laboratoriów 1, 2, 5 i 6 (PASS), zachowując status NV dla modułów sprzętowych AR/MR (Lab 3–4). Powtarzalny test ścieżki funkcjonalnej (v1 = 2: chwyt bezpośredni Module_A, osadzenie w Socket_A, ray i kliknięcie Potwierdź alarm) w 3 próbach zakończył się 100% skutecznością (0 nieudanych aktywacji), co spełnia wymagania etapu 3.0."
+    }
+  ],
+  "labNumber": 7,
+  "createdAtUtc": "2026-12-16T16:49:14.2410372Z",
+  "submissionId": "896af49c4aa44dacaf393669dd5a7e74",
+  "updatedAtUtc": "2026-12-16T17:18:00.6922882Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173371"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 0,
+    "elapsedSeconds": 0,
+    "lastEventAtUtc": "",
+    "firstEventAtUtc": "",
+    "playModeSeconds": 0,
+    "playModeSessions": 0
+  },
+  "activityTimeline": []
+}
