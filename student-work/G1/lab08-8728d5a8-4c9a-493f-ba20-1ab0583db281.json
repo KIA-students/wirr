@@ -1,0 +1,179 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S59ba10af84ac4e88ae3727c555eaee57",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173364"
+    },
+    {
+      "key": "variant.v1",
+      "value": "5"
+    },
+    {
+      "key": "variant.v2",
+      "value": "2"
+    },
+    {
+      "key": "variant.v3",
+      "value": "4"
+    },
+    {
+      "key": "variant.v4",
+      "value": "1"
+    },
+    {
+      "key": "variant.v5",
+      "value": "3"
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "cp30.scenario",
+      "value": "Pracownik techniczny musi sprawdzić trzy różne punkty kontrolne stanowiska bez pominięcia żadnego z nich i bez podwójnego zliczania; celem demonstratora jest jednoznaczna rejestracja stanu kontroli, czasu próby oraz obsługa przerwania."
+    },
+    {
+      "key": "cp30.acceptance",
+      "value": "Próba kończy się statusem SUKCES wyłącznie po wskazaniu 3 odrębnych punktów (3/3), powtórne kliknięcie tego samego punktu nie zwiększa licznika, przerwanie zapisuje wynik nieudany, a każda próba zapisuje wariant, numer, sukces i czas w pliku JSON."
+    },
+    {
+      "key": "cp35.source",
+      "value": "UNITY_EDITOR (PC, Game View, wejście myszą / przyciski ekranowe, Input System Package New; bez fizycznego HMD)."
+    },
+    {
+      "key": "cp30.running",
+      "value": "true"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "Unity 6000.6.5f1 (URP), scena Assets/WiRR/Lab08/Scenes/Lab08_Demonstrator.unity, skrypty InspectionTrial.cs i InspectionMouseInput.cs,\ntrzy obiekty kontrolne w rozstawie 0.65 m (Punkt1–Punkt3). W teście potwierdzono zaliczenie po wskazaniu 3 różnych punktów (SUKCES),\nbrak podwójnego zliczania przy wielokrotnym kliknięciu Punkt1 (licznik pozostał 1/3), poprawne przerwanie (PRZERWANO) oraz zapis pliku \nevidence/lab08/WiRR-Lab08-results.json i zrzutu evidence/lab08/lab08-scene.png."
+    }
+  ],
+  "labNumber": 8,
+  "createdAtUtc": "2026-12-16T17:23:34.9361752Z",
+  "submissionId": "bccc1e9ad1684bd2844e02a1239aa8f4",
+  "updatedAtUtc": "2026-12-16T18:05:25.6141636Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173364"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 15,
+    "elapsedSeconds": 2412.834,
+    "lastEventAtUtc": "2026-12-16T18:05:23.9535363Z",
+    "firstEventAtUtc": "2026-12-16T17:25:11.1193370Z",
+    "playModeSeconds": 0,
+    "playModeSessions": 0
+  },
+  "activityTimeline": [
+    {
+      "result": "ok",
+      "eventName": "lab_selected",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:11.1193370Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=0",
+      "eventName": "dependency_install_started",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:13.9961014Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:17.8127303Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:17.8173191Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:17.8439386Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:19.2074853Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=0;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:23.6952187Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:33.8471080Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:37.9428444Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:37.9486358Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:37.9631862Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=0",
+      "eventName": "dependency_install_started",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:39.3864217Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=0;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:42.5718616Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T17:25:47.0365350Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T18:05:23.9535363Z",
+      "durationSeconds": 0
+    }
+  ]
+}
