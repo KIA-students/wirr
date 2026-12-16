@@ -1,0 +1,193 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "Sad61ba497c73445ba9d721e85abe6a7c",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173356"
+    },
+    {
+      "key": "variant.v1",
+      "value": "2"
+    },
+    {
+      "key": "variant.v2",
+      "value": "4"
+    },
+    {
+      "key": "variant.v3",
+      "value": "1"
+    },
+    {
+      "key": "variant.v4",
+      "value": "3"
+    },
+    {
+      "key": "variant.v5",
+      "value": "5"
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "cp30.scenario",
+      "value": "Operator stanowiska pakowania może pominąć kontrolę jednego z urządzeń. Celem demonstratora jest sprawdzenie wagi, skanera i drukarki etykiet przed rozpoczęciem pracy."
+    },
+    {
+      "key": "cp30.acceptance",
+      "value": "Wskazanie trzech różnych urządzeń (3/3) kończy próbę sukcesem i powoduje zapis czasu wykonania w sekundach."
+    },
+    {
+      "key": "cp35.source",
+      "value": "UNITY_EDITOR - środowisko Unity 6.6 na komputerze PC, interakcja za pomocą myszy."
+    },
+    {
+      "key": "cp30.running",
+      "value": "true"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "Demonstrator uruchomiono w Unity 6000.6.5f1 w trybie Play Mode na komputerze PC. Za pomocą myszy wskazywano trzy elementy stanowiska pakowania \n- wagę, skaner i drukarkę. Wykonano trzy próby wariantu A, z czego dwie zakończyły się sukcesem w czasie 2,66 s i 1,99 s. \nTrzecia próba zakończyła się niepowodzeniem. Skuteczność wyniosła 66,67%. Wyniki zapisano w pliku JSON w katalogu evidence/lab08/."
+    }
+  ],
+  "labNumber": 8,
+  "createdAtUtc": "2026-12-15T19:47:07.3931226Z",
+  "submissionId": "1913a2ee25834179bd554410c24294ca",
+  "updatedAtUtc": "2026-12-15T20:06:13.4309604Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173356"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 17,
+    "elapsedSeconds": 1203.577,
+    "lastEventAtUtc": "2026-12-15T20:02:18.0422486Z",
+    "firstEventAtUtc": "2026-12-15T19:42:14.4651004Z",
+    "playModeSeconds": 170.761,
+    "playModeSessions": 2
+  },
+  "activityTimeline": [
+    {
+      "result": "ok",
+      "eventName": "lab_selected",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:14.4651004Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:16.5983150Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=0",
+      "eventName": "dependency_install_started",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:21.3373985Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:25.5454976Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:25.5486004Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:25.5697109Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:34.7921196Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=0;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:42.2365436Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "checkpoint=3.0;state=completed",
+      "eventName": "task_step_changed",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:52.3428265Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "checkpoint=3.0;state=reopened",
+      "eventName": "task_step_changed",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:42:52.9933999Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:47:07.4067029Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:57:11.7995297Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T19:59:17.7285720Z",
+      "durationSeconds": 125.932
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T20:00:00.9047921Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T20:00:45.7369261Z",
+      "durationSeconds": 44.829
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T20:00:49.3527304Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-15T20:02:18.0422486Z",
+      "durationSeconds": 0
+    }
+  ]
+}
