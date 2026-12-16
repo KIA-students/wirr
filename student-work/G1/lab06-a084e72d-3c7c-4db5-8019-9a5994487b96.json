@@ -1,0 +1,189 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "Sa31a6570902b412f8bf1305e94ebf0e2",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173371"
+    },
+    {
+      "key": "variant.v1",
+      "value": "2"
+    },
+    {
+      "key": "variant.v2",
+      "value": "4"
+    },
+    {
+      "key": "variant.v3",
+      "value": "1"
+    },
+    {
+      "key": "variant.v4",
+      "value": "3"
+    },
+    {
+      "key": "variant.v5",
+      "value": "5"
+    },
+    {
+      "key": "cp40.latency_ms",
+      "value": ""
+    },
+    {
+      "key": "cp40.jitter_ms",
+      "value": ""
+    },
+    {
+      "key": "cp45.stale_ms",
+      "value": ""
+    },
+    {
+      "key": "cp45.recovery_ms",
+      "value": ""
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "table.lab06_environment.ros_2.wartość",
+      "value": "ROS 2 Humble (Ubuntu 22.04)"
+    },
+    {
+      "key": "table.lab06_environment.gazebo_sim.wartość",
+      "value": "Gazebo Sim Fortress (6.x)"
+    },
+    {
+      "key": "table.lab06_environment.ros_gz.wartość",
+      "value": "ros-humble-ros-gz"
+    },
+    {
+      "key": "table.lab06_environment.gz_ros2_control.wartość",
+      "value": "ros-humble-gz-ros2-control (GazeboSimSystem)"
+    },
+    {
+      "key": "table.lab06_environment.robot.wartość",
+      "value": "RRBot (ros2_control_demo_example_9)"
+    },
+    {
+      "key": "table.lab06_environment.ros_tcp_connector.wartość",
+      "value": "v0.7.1 (protokół ROS2)"
+    },
+    {
+      "key": "table.lab06_environment.endpoint.wartość",
+      "value": "ROS-TCP-Endpoint ROS2v0.7.0"
+    },
+    {
+      "key": "table.lab06_environment.ipv4_hosta.wartość",
+      "value": "127.0.0.1"
+    },
+    {
+      "key": "table.lab06_environment.transport.wartość",
+      "value": "TCP (ROS-TCP-Endpoint / ROS-TCP-Connector)"
+    },
+    {
+      "key": "table.lab06_environment.port.wartość",
+      "value": "10000"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_1.komenda_joint1",
+      "value": "0.5"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_2.komenda_joint1",
+      "value": "-0.7"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_3.komenda_joint1",
+      "value": "0.0"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_1.komenda_joint2",
+      "value": "-0.5"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_2.komenda_joint2",
+      "value": "0.3"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_3.komenda_joint2",
+      "value": "0.0"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_1.jointstate_joint1",
+      "value": "0.4999"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_2.jointstate_joint1",
+      "value": "-0.6998"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_3.jointstate_joint1",
+      "value": "0.0000"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_1.jointstate_joint2",
+      "value": "-0.5000"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_2.jointstate_joint2",
+      "value": "0.3001"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_3.jointstate_joint2",
+      "value": "0.0000"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_1.gazebo_unity_zgodne",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_2.gazebo_unity_zgodne",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_3.gazebo_unity_zgodne",
+      "value": "tak"
+    },
+    {
+      "key": "cp30.mode",
+      "value": "LOCAL"
+    },
+    {
+      "key": "cp30.ros_version",
+      "value": "ROS 2 Humble (Ubuntu 22.04)"
+    },
+    {
+      "key": "cp30.gazebo_version",
+      "value": "Gazebo Sim Fortress (ros2_control_demo_example_9 — RRBot)"
+    },
+    {
+      "key": "cp30.joint_rate_hz",
+      "value": "100"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "Symulacja RRBot w Gazebo Sim działa poprawnie: aktywne kontrolery joint_state_broadcaster i forward_position_controller publikują stan przegubów na /joint_states (sensor_msgs/msg/JointState) z częstotliwością ~100 Hz, a ROS-TCP-Endpoint przekazuje wiadomości przez TCP (port 10000) do ROS-TCP-Connector w Unity. Dla wszystkich trzech konfiguracji ([0.5, -0.5], [-0.7, 0.3], [0.0, 0.0]) odczytane pozycje w /joint_states pokryły się z wartościami zadanymi, a ruch modelu w Gazebo odpowiadał wizualizacji w Unity."
+    }
+  ],
+  "labNumber": 6,
+  "createdAtUtc": "2026-12-16T16:34:01.7128125Z",
+  "submissionId": "de8fba75eb374580a935cc97aae16e45",
+  "updatedAtUtc": "2026-12-16T16:49:05.7557472Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173371"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 0,
+    "elapsedSeconds": 0,
+    "lastEventAtUtc": "",
+    "firstEventAtUtc": "",
+    "playModeSeconds": 0,
+    "playModeSessions": 0
+  },
+  "activityTimeline": []
+}
