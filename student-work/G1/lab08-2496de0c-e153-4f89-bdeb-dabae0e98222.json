@@ -1,0 +1,73 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "Sa31a6570902b412f8bf1305e94ebf0e2",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173371"
+    },
+    {
+      "key": "variant.v1",
+      "value": "2"
+    },
+    {
+      "key": "variant.v2",
+      "value": "4"
+    },
+    {
+      "key": "variant.v3",
+      "value": "1"
+    },
+    {
+      "key": "variant.v4",
+      "value": "3"
+    },
+    {
+      "key": "variant.v5",
+      "value": "5"
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "cp30.scenario",
+      "value": "Operator musi sprawdzić trzy punkty stanowiska bez pominięcia żadnego elementu i bez podwójnego zliczania. Celem demonstratora jest przeprowadzenie inspekcji trzech obiektów oraz zapisanie czasu i wyniku próby."
+    },
+    {
+      "key": "cp30.acceptance",
+      "value": "Status SUKCES (3/3) dopiero po wskazaniu trzech różnych punktów, zatrzymanie licznika na 1/3 przy ponownym kliknięciu tego samego celu oraz zapis niepowodzenia po kliknięciu PRZERWIJ."
+    },
+    {
+      "key": "cp35.source",
+      "value": "UNITY_EDITOR (Wariant A – inspekcja myszą na PC, zapis do WiRR-Lab08-results.json)"
+    },
+    {
+      "key": "cp30.running",
+      "value": "true"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "Scena Lab08_Demonstrator.unity (Unity 6000.6.x, URP, UNITY_EDITOR) z trzema obiektami (Punkt1–Punkt3) oraz skryptami InspectionTrial.cs i InspectionMouseInput.cs. Potwierdzono zaliczenie próby po kliknięciu 3 różnych celów, blokadę ponownego wskazania tego samego elementu (1/3) oraz zapis wyników do JSON w evidence/lab08/."
+    }
+  ],
+  "labNumber": 8,
+  "createdAtUtc": "2026-12-16T17:18:39.0183510Z",
+  "submissionId": "4da9706ae68840f8bd745bdd11270d3e",
+  "updatedAtUtc": "2026-12-16T17:20:30.1815964Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173371"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 0,
+    "elapsedSeconds": 0,
+    "lastEventAtUtc": "",
+    "firstEventAtUtc": "",
+    "playModeSeconds": 0,
+    "playModeSessions": 0
+  },
+  "activityTimeline": []
+}
