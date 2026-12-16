@@ -1,0 +1,291 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "Sa31a6570902b412f8bf1305e94ebf0e2",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173371"
+    },
+    {
+      "key": "variant.v1",
+      "value": "2"
+    },
+    {
+      "key": "variant.v2",
+      "value": "4"
+    },
+    {
+      "key": "variant.v3",
+      "value": "1"
+    },
+    {
+      "key": "variant.v4",
+      "value": "3"
+    },
+    {
+      "key": "variant.v5",
+      "value": "5"
+    },
+    {
+      "key": "table.lab05_benchmark.a1.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.a2.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.a3.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.b1.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.b2.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.b3.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.c1.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.c2.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.c3.fps",
+      "value": ""
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "cp30.source_format",
+      "value": "STEP AP214/B-Rep (makerbeam_bracket_90degree.stp) -> tessellacja CAD -> Blender -> FBX"
+    },
+    {
+      "key": "table.lab05_topology.baseline.meshfilter",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_topology.baseline.vertices",
+      "value": "1428"
+    },
+    {
+      "key": "table.lab05_topology.baseline.triangles",
+      "value": "1864"
+    },
+    {
+      "key": "table.lab05_topology.baseline.submeshes",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_topology.baseline.material_slots",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_topology.baseline.boundary_edges",
+      "value": "192"
+    },
+    {
+      "key": "table.lab05_topology.baseline.non_manifold",
+      "value": "0"
+    },
+    {
+      "key": "table.lab05_topology.baseline.degenerate",
+      "value": "0"
+    },
+    {
+      "key": "table.lab05_topology.baseline.q05",
+      "value": "0.214"
+    },
+    {
+      "key": "table.lab05_topology.baseline.qmedian",
+      "value": "0.682"
+    },
+    {
+      "key": "table.lab05_topology.baseline.world_size_xyz",
+      "value": "(0.030, 0.030, 0.002) m"
+    },
+    {
+      "key": "table.lab05_formats.a.format",
+      "value": "FBX (bez jawnego Triangulate)"
+    },
+    {
+      "key": "table.lab05_formats.b.format",
+      "value": "FBX (Triangulate: Beauty)"
+    },
+    {
+      "key": "table.lab05_formats.a.rozmiar",
+      "value": "84.2 KB"
+    },
+    {
+      "key": "table.lab05_formats.b.rozmiar",
+      "value": "86.5 KB"
+    },
+    {
+      "key": "table.lab05_formats.c.rozmiar",
+      "value": "86.1 KB"
+    },
+    {
+      "key": "table.lab05_formats.c.format",
+      "value": "FBX (Triangulate: Shortest Diagonal)"
+    },
+    {
+      "key": "table.lab05_formats.a.obiekty",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.b.obiekty",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.c.obiekty",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.a.vertices",
+      "value": "1428"
+    },
+    {
+      "key": "table.lab05_formats.b.vertices",
+      "value": "1428"
+    },
+    {
+      "key": "table.lab05_formats.c.vertices",
+      "value": "1428"
+    },
+    {
+      "key": "table.lab05_formats.c.triangles",
+      "value": "1864"
+    },
+    {
+      "key": "table.lab05_formats.b.triangles",
+      "value": "1864"
+    },
+    {
+      "key": "table.lab05_formats.a.triangles",
+      "value": "1864"
+    },
+    {
+      "key": "table.lab05_formats.c.submesh",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.b.submesh",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.a.submesh",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.c.materiały",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.a.materiały",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.b.materiały",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.b.uv",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab05_formats.a.uv",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab05_formats.c.uv",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab05_formats.c.hierarchia",
+      "value": "zachowana (1 root)"
+    },
+    {
+      "key": "table.lab05_formats.b.hierarchia",
+      "value": "zachowana (1 root)"
+    },
+    {
+      "key": "table.lab05_formats.a.hierarchia",
+      "value": "zachowana (1 root)"
+    },
+    {
+      "key": "table.lab05_formats.a.wymiary_ok",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab05_formats.b.wymiary_ok",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab05_formats.c.wymiary_ok",
+      "value": "tak"
+    },
+    {
+      "key": "cp30.triangles_before",
+      "value": "1864"
+    },
+    {
+      "key": "cp30.triangles_after",
+      "value": "1864"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "Model zaimportowano w skali 1:1 (localScale = (1,1,1), wymiary 0.030 × 0.030 × 0.002 m), uzyskując 1864 trójkąty, 0 błędów non-manifold i degeneracji oraz 192 krawędzie brzegowe wynikające ze szwów normalnych. Warianty triangulacji (A/B/C) zachowały identyczną liczbę trójkątów (1864) i hierarchię, jednak jawna triangulacja (Beauty) daje bardziej przewidywalny podział ścian."
+    }
+  ],
+  "labNumber": 5,
+  "createdAtUtc": "2026-12-16T16:22:51.1494352Z",
+  "submissionId": "92b4cae2b42e4c918753c7264c7c1526",
+  "updatedAtUtc": "2026-12-16T16:33:10.0756523Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173371"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 3,
+    "elapsedSeconds": 599.017,
+    "lastEventAtUtc": "2026-12-16T16:33:04.8501936Z",
+    "firstEventAtUtc": "2026-12-16T16:23:05.8328587Z",
+    "playModeSeconds": 0,
+    "playModeSessions": 0
+  },
+  "activityTimeline": [
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-16T16:23:05.8328587Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-16T16:25:06.8532289Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-16T16:33:04.8501936Z",
+      "durationSeconds": 0
+    }
+  ]
+}
