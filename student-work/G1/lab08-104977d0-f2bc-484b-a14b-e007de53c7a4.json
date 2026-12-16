@@ -1,0 +1,207 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S5c40990c950c4001bf2a9616cbc3124e",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173368"
+    },
+    {
+      "key": "variant.v1",
+      "value": "4"
+    },
+    {
+      "key": "variant.v2",
+      "value": "1"
+    },
+    {
+      "key": "variant.v3",
+      "value": "3"
+    },
+    {
+      "key": "variant.v4",
+      "value": "5"
+    },
+    {
+      "key": "variant.v5",
+      "value": "2"
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "cp30.scenario",
+      "value": "Pracownik utrzymania ruchu musi przeprowadzić kontrolę trzech elementów stanowiska przemysłowego. Celem demonstratora jest wspomaganie inspekcji poprzez rejestrowanie sprawdzonych elementów oraz informowanie o zakończeniu procedury."
+    },
+    {
+      "key": "cp30.acceptance",
+      "value": "Poprawne wskazanie trzech różnych elementów stanowiska (3/3), wyświetlenie komunikatu SUKCES oraz zapis czasu wykonania próby. Ponowne wskazanie tego samego elementu nie zwiększa licznika."
+    },
+    {
+      "key": "cp35.source",
+      "value": "UNITY_EDITOR – dane pochodzące z prób wykonanych w środowisku Unity na komputerze PC, z wykorzystaniem myszy. Wyniki rejestrowane automatycznie w pliku WiRR-Lab08-results.json."
+    },
+    {
+      "key": "cp30.running",
+      "value": "true"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "Demonstrator uruchomiono w środowisku Unity Editor na komputerze PC z systemem Windows. \nScena zawiera trzy punkty kontrolne wskazywane za pomocą myszy. \nW przeprowadzonej próbie poprawnie sprawdzono trzy różne elementy (3/3), uzyskując komunikat SUKCES. \nDowodem działania jest plik WiRR-Lab08-results.json zawierający wynik oraz czas wykonania próby. Kryterium akceptacji zostało spełnione."
+    }
+  ],
+  "labNumber": 8,
+  "createdAtUtc": "2026-12-16T14:02:24.6425279Z",
+  "submissionId": "d905f95c297846e7a2d53a87eb03f374",
+  "updatedAtUtc": "2026-12-16T16:47:32.0742023Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173368"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 19,
+    "elapsedSeconds": 9272.81,
+    "lastEventAtUtc": "2026-12-16T16:47:30.2003651Z",
+    "firstEventAtUtc": "2026-12-16T14:12:57.3906745Z",
+    "playModeSeconds": 4099.71,
+    "playModeSessions": 3
+  },
+  "activityTimeline": [
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T14:12:57.3906745Z",
+      "durationSeconds": 1718.533
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:01.9704714Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:07.2425674Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=0",
+      "eventName": "dependency_install_started",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:11.7663474Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:14.5815810Z",
+      "durationSeconds": 2261.803
+    },
+    {
+      "result": "packages=0",
+      "eventName": "dependency_install_started",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:17.6477730Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:26.3347428Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:26.3474527Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:26.4899837Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:32.5173602Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:40.4104708Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:44.3005084Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=0;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:25:55.8594122Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:42:30.1949976Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:42:32.3011373Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:42:38.1388637Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:44:07.6033369Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:46:06.9786453Z",
+      "durationSeconds": 119.374
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T16:47:30.2003651Z",
+      "durationSeconds": 0
+    }
+  ]
+}
