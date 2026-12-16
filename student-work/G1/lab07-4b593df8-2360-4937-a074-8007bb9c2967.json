@@ -1,0 +1,1028 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S59ba10af84ac4e88ae3727c555eaee57",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173364"
+    },
+    {
+      "key": "variant.v1",
+      "value": "5"
+    },
+    {
+      "key": "variant.v2",
+      "value": "2"
+    },
+    {
+      "key": "variant.v3",
+      "value": "4"
+    },
+    {
+      "key": "variant.v4",
+      "value": "1"
+    },
+    {
+      "key": "variant.v5",
+      "value": "3"
+    },
+    {
+      "key": "table.lab07_performance.bezczynność.ms_kl_mediana",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_performance.nominalny.ms_kl_mediana",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_performance.obciążeniowy.ms_kl_mediana",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_risk.r_01.r",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_risk.r_02.r",
+      "value": ""
+    },
+    {
+      "key": "table.lab07_risk.r_03.r",
+      "value": ""
+    },
+    {
+      "key": "cp30.smoke_pass",
+      "value": "3"
+    },
+    {
+      "key": "cp30.nv",
+      "value": "2"
+    },
+    {
+      "key": "cp40.success_rate",
+      "value": ""
+    },
+    {
+      "key": "cp40.false_activations",
+      "value": ""
+    },
+    {
+      "key": "cp40.assistance",
+      "value": ""
+    },
+    {
+      "key": "cp50.max_risk",
+      "value": ""
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_01_uruchomienie.kryterium",
+      "value": "Scena uruchamia się w Play Mode bez błędów w Console, z jednym XR Origin i jedną aktywną kamerą."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_01_uruchomienie.źródło_uzasadnienie",
+      "value": "Instrukcja Lab 07, krok 2–3."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_01_uruchomienie.blokujące",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_02_funkcjonalność.kryterium",
+      "value": "Module_A można chwycić, przenieść i poprawnie osadzić w Socket_A."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_02_funkcjonalność.źródło_uzasadnienie",
+      "value": "Kontrakt interakcji z Lab 02."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_02_funkcjonalność.blokujące",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_03_wydajność.kryterium",
+      "value": "Mediana czasu klatki nie przekracza 13.89 ms (budżet dla 72 Hz)."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_03_wydajność.źródło_uzasadnienie",
+      "value": "Budżet klatki T_budget= 1000/f dla 72 Hz (sekcja 12 Lab 07)."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_03_wydajność.blokujące",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_04_stabilność.kryterium",
+      "value": "Brak zawieszeń, wyjątków krytycznych i ciągłego wzrostu pamięci w Play Mode."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_04_stabilność.źródło_uzasadnienie",
+      "value": "Play Mode i Console (Lab 07, sekcja 13)."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_04_stabilność.blokujące",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_05_użyteczność.kryterium",
+      "value": "Obiekt, socket i wskaźnik stanu są czytelne i obsługiwane bez zmian w Inspectorze."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_05_użyteczność.źródło_uzasadnienie",
+      "value": "Wymagania sceny walidacyjnej (Lab 07)."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_05_użyteczność.blokujące",
+      "value": "nie"
+    },
+    {
+      "key": "table.lab07_acceptance.ac_06_bezpieczeństwo.kryterium",
+      "value": "Utrata wejścia lub przerwanie testu nie powoduje niekontrolowanego ruchu ani błędów krytycznych."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_06_bezpieczeństwo.źródło_uzasadnienie",
+      "value": "Zasada stanu bezpiecznego (Lab 07, sekcja 15)."
+    },
+    {
+      "key": "table.lab07_acceptance.ac_06_bezpieczeństwo.blokujące",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.warunek",
+      "value": "Uruchomienie sceny bez błędów krytycznych."
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.oczekiwany",
+      "value": "Scena startuje, 0 błędów w Console."
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.rzeczywisty",
+      "value": "Scena uruchomiła się poprawnie, 0 błędów krytycznych w Console."
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.status_pass_fail_nv",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_smoke.sm_01.dowód",
+      "value": "evidence/lab07/SM-01-console.png"
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.warunek",
+      "value": "Jeden XR Origin i jedna aktywna kamera."
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.oczekiwany",
+      "value": "1 XR Origin (skala 1,1,1) i 1 aktywna Main Camera."
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.rzeczywisty",
+      "value": "Potwierdzono 1 XR Origin i 1 aktywną kamerę główną."
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.status_pass_fail_nv",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_smoke.sm_02.dowód",
+      "value": "evidence/lab07/SM-02-camera.png"
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.warunek",
+      "value": "Reakcja na wejście użytkownika."
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.oczekiwany",
+      "value": "Kontrolery działają, obiekt można chwycić i puścić."
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.rzeczywisty",
+      "value": "Symulator XR reaguje; Module_A da się chwycić i odłożyć."
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.status_pass_fail_nv",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_smoke.sm_03.dowód",
+      "value": "evidence/lab07/SM-03-input.png"
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.warunek",
+      "value": "Inicjalizacja podsystemów AR."
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.oczekiwany",
+      "value": "Manager AR działa na urządzeniu docelowym."
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.rzeczywisty",
+      "value": "Nie testowano AR w tej scenie (brak telefonu ARCore)."
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.status_pass_fail_nv",
+      "value": "NV"
+    },
+    {
+      "key": "table.lab07_smoke.sm_04.dowód",
+      "value": "evidence/lab07/SM-04-xr-logs.png"
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.warunek",
+      "value": "Połączenie Gazebo / ROS 2 / Unity."
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.oczekiwany",
+      "value": "Odbiór /joint_states dla RRBot (Lab 06)."
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.rzeczywisty",
+      "value": "Nie testowano — Lab 06 nie było realizowane."
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.status_pass_fail_nv",
+      "value": "NV"
+    },
+    {
+      "key": "table.lab07_smoke.sm_05.dowód",
+      "value": "Brak (Lab 06 pominięty)"
+    },
+    {
+      "key": "table.lab07_functional.lab_1.funkcja_kontrakt",
+      "value": "XR Origin, skala, osie i baseline."
+    },
+    {
+      "key": "table.lab07_functional.lab_1.procedura",
+      "value": "Sprawdzenie XR Origin, Cube_1m i pomiar 180 klatek na PC."
+    },
+    {
+      "key": "table.lab07_functional.lab_1.oczekiwany",
+      "value": "Skala (1,1,1), poprawny wymiar 1 m, odczyt FPS/ms."
+    },
+    {
+      "key": "table.lab07_functional.lab_1.rzeczywisty",
+      "value": "1 XR Origin, skala (1,1,1). Mediana baseline: 240.5 FPS (4.16 ms)."
+    },
+    {
+      "key": "table.lab07_functional.lab_1.status",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_functional.lab_1.dowód",
+      "value": "evidence/lab01.md"
+    },
+    {
+      "key": "table.lab07_functional.lab_2.funkcja_kontrakt",
+      "value": "Chwyt, promień, UI i lokomocja."
+    },
+    {
+      "key": "table.lab07_functional.lab_2.procedura",
+      "value": "5 prób w XR Simulation: chwyt Module_A, osadzenie w Socket_A, obsługa UI."
+    },
+    {
+      "key": "table.lab07_functional.lab_2.oczekiwany",
+      "value": "Poprawne osadzenie, brak błędów promienia i UI."
+    },
+    {
+      "key": "table.lab07_functional.lab_2.rzeczywisty",
+      "value": "5/5 prób poprawnych, mediana czasu 6.8 s, 0 błędów."
+    },
+    {
+      "key": "table.lab07_functional.lab_2.status",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_functional.lab_2.dowód",
+      "value": "evidence/lab02.md"
+    },
+    {
+      "key": "table.lab07_functional.lab_3.funkcja_kontrakt",
+      "value": "Rejestracja AR i błąd rejestracji."
+    },
+    {
+      "key": "table.lab07_functional.lab_3.procedura",
+      "value": "3 próby w XR Simulation: sprawdzenie SessionTracking, płaszczyzny i notTrackingReason."
+    },
+    {
+      "key": "table.lab07_functional.lab_3.oczekiwany",
+      "value": "Osiągnięcie SessionTracking i wykrycie płaszczyzny."
+    },
+    {
+      "key": "table.lab07_functional.lab_3.rzeczywisty",
+      "value": "SessionTracking uzyskane (notTrackingReason=None), płaszczyzna po 0.92 s (symulacja PC, bez telefonu)."
+    },
+    {
+      "key": "table.lab07_functional.lab_3.status",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_functional.lab_3.dowód",
+      "value": "evidence/lab03.md"
+    },
+    {
+      "key": "table.lab07_functional.lab_4.funkcja_kontrakt",
+      "value": "Mieszanie rzeczywistości / okluzja."
+    },
+    {
+      "key": "table.lab07_functional.lab_4.procedura",
+      "value": "3 próby w XR Simulation: diagnostyka tekstury głębi i trybu wygładzania."
+    },
+    {
+      "key": "table.lab07_functional.lab_4.oczekiwany",
+      "value": "Dostępność tekstury głębi i odczyt stanu subsystemu."
+    },
+    {
+      "key": "table.lab07_functional.lab_4.rzeczywisty",
+      "value": "Tekstura głębi GPU dostępna w 100% prób; Temporal smoothing: Unsupported (symulacja PC, bez testu na telefonie)."
+    },
+    {
+      "key": "table.lab07_functional.lab_4.status",
+      "value": "PASS"
+    },
+    {
+      "key": "table.lab07_functional.lab_4.dowód",
+      "value": "evidence/lab04.md"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.funkcja_kontrakt",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.procedura",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.oczekiwany",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.rzeczywisty",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.status",
+      "value": "NV"
+    },
+    {
+      "key": "table.lab07_functional.lab_5.dowód",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.funkcja_kontrakt",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.procedura",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.oczekiwany",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.rzeczywisty",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.dowód",
+      "value": "-"
+    },
+    {
+      "key": "table.lab07_functional.lab_6.status",
+      "value": "NV"
+    },
+    {
+      "key": "cp30.blocking_fail",
+      "value": "0"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "Wszystkie kryteria blokujące dla środowiska PC (XR Simulation) zostały spełnione: scena uruchamia się bez błędów krytycznych, XR Origin i kamera \nsą skonfigurowane poprawnie, interakcja z Module_A/Socket_A działa powtarzalnie, a mediana czasu klatki (4.16 ms) mieści się w budżecie 13.89 ms. \nWyniki Lab 3 i 4 dotyczą symulacji PC i nie potwierdzają działania ARCore na telefonie, a Lab 5 i 6 oznaczono jako NV (nierealizowane).\nSystem kwalifikuje się do warunkowej akceptacji (ACCEPT WITH CONDITIONS)."
+    }
+  ],
+  "labNumber": 7,
+  "createdAtUtc": "2026-12-16T16:10:51.5929672Z",
+  "submissionId": "5d032d248307419995a94867e9898863",
+  "updatedAtUtc": "2026-12-16T17:10:50.5745248Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173364"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 86,
+    "elapsedSeconds": 4844.265,
+    "lastEventAtUtc": "2026-12-16T17:09:35.9198999Z",
+    "firstEventAtUtc": "2026-12-16T15:48:51.6548482Z",
+    "playModeSeconds": 0,
+    "playModeSessions": 0
+  },
+  "activityTimeline": [
+    {
+      "result": "ok",
+      "eventName": "lab_selected",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:48:51.6548482Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:50:30.9605211Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:50:40.0947719Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:50:40.1013801Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:50:40.1235179Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:50:42.3198155Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:51:01.2021935Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "checkpoint=3.0;state=completed",
+      "eventName": "task_step_changed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:51:20.6225706Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "checkpoint=3.0;state=reopened",
+      "eventName": "task_step_changed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:51:21.2198325Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "checkpoint=3.0;state=completed",
+      "eventName": "task_step_changed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:51:23.0897717Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "checkpoint=3.0;state=reopened",
+      "eventName": "task_step_changed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:51:23.8824052Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:52:30.8688054Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:52:39.5827425Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:52:51.4610767Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:52:55.5886543Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:53:38.4700452Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:53:39.6513280Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:53:39.7848675Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:54:48.5230007Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:54:52.2559774Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:54:52.2704166Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:54:52.2827093Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:54:52.8100521Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:54:59.3863069Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:54:59.3924343Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:54:59.4088695Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:54:59.8855497Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:00.5156822Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:02.7828055Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:06.2820682Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:12.1882430Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:12.9635163Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:13.0903585Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:13.2392224Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:13.3610625Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:13.5532843Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:55:37.6963523Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:58:40.0288958Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:59:55.2129639Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:59:57.0740957Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:59:59.4537975Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:59:59.4583995Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T15:59:59.4696280Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:00.4795638Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:01.8925129Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:01.8971400Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:01.9103061Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:02.6446634Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:03.0625207Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:03.1561771Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:03.2933165Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:03.4214178Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:03.5758317Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:03.7467636Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:07.5056997Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=1",
+      "eventName": "dependency_install_started",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:10.9890382Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:13.2238332Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:18.3108753Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:18.6512773Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:18.8059514Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:18.9477240Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:19.1038989Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:19.2386638Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:19.3863474Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:19.5112788Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:00:19.6402166Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:03:33.5737110Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:03:38.6137913Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:04:09.4112997Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:04:10.2712563Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:04:12.6606152Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:04:12.7724292Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_quitting",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:06:04.4077641Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:08:00.7566674Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:08:19.2389598Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:08:27.3759393Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:08:29.3833023Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:08:29.3891684Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:08:29.4027514Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:08:30.3807083Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:08:32.5924843Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:08:38.6993722Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=0;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:10:35.3971730Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:10:39.1438823Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T16:10:51.6069001Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 7,
+      "timestampUtc": "2026-12-16T17:09:35.9198999Z",
+      "durationSeconds": 0
+    }
+  ]
+}
