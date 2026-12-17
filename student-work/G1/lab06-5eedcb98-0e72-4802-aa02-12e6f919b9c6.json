@@ -1,0 +1,276 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S25a7b43dd9e34bb4bdc8a2660063d395",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173358"
+    },
+    {
+      "key": "variant.v1",
+      "value": "4"
+    },
+    {
+      "key": "variant.v2",
+      "value": "1"
+    },
+    {
+      "key": "variant.v3",
+      "value": "3"
+    },
+    {
+      "key": "variant.v4",
+      "value": "5"
+    },
+    {
+      "key": "variant.v5",
+      "value": "2"
+    },
+    {
+      "key": "cp40.latency_ms",
+      "value": ""
+    },
+    {
+      "key": "cp40.jitter_ms",
+      "value": ""
+    },
+    {
+      "key": "cp45.stale_ms",
+      "value": ""
+    },
+    {
+      "key": "cp45.recovery_ms",
+      "value": ""
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "table.lab06_environment.ros_2.wartość",
+      "value": "brak"
+    },
+    {
+      "key": "table.lab06_environment.gazebo_sim.wartość",
+      "value": "brak"
+    },
+    {
+      "key": "table.lab06_environment.ros_gz.wartość",
+      "value": "brak"
+    },
+    {
+      "key": "table.lab06_environment.gz_ros2_control.wartość",
+      "value": "brak"
+    },
+    {
+      "key": "table.lab06_environment.robot.wartość",
+      "value": "model dydaktyczny RR; źródłem jest syntetyczny plik JointState, nie rzeczywisty robot"
+    },
+    {
+      "key": "table.lab06_environment.ros_tcp_connector.wartość",
+      "value": "brak"
+    },
+    {
+      "key": "table.lab06_environment.endpoint.wartość",
+      "value": "brak"
+    },
+    {
+      "key": "table.lab06_environment.ipv4_hosta.wartość",
+      "value": "brak"
+    },
+    {
+      "key": "table.lab06_environment.port.wartość",
+      "value": "brak"
+    },
+    {
+      "key": "table.lab06_environment.transport.wartość",
+      "value": "odtwarzanie zapisu z pliku JointState"
+    },
+    {
+      "key": "cp30.mode",
+      "value": "LOCAL"
+    },
+    {
+      "key": "cp30.ros_version",
+      "value": "nie uruchamiano ROS 2; źródłem był zapis ROS_REPLAY"
+    },
+    {
+      "key": "cp30.gazebo_version",
+      "value": "N/A — nie uruchamiano Gazebo; doświadczenie prowadzono w Unity na zapisie ROS_REPLAY (syntetyczny plik JointState)"
+    },
+    {
+      "key": "cp30.joint_rate_hz",
+      "value": "10"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "W próbach 1–3 na zapisie ROS_REPLAY (watchdog_s: 0.25 -> 1 -> 1; gap_s: 1.5 -> 1.5 -> 3) obserwowano odtwarzanie\n strumienia (ok. 73–298 odebranych wiadomości, mediana odstępu ok. 100.098–100.189 ms) przy płynnym renderowaniu\n (mediana klatki ok. 3.992–4.248 ms), jednak w zapisanych logach stale_episodes wynosiło 0.000, a wartości komend/JointState\n oraz czasy przejścia STALE i RTT nie były dostępne — brak danych. Płynność obrazu nie dowodzi aktualności danych, \na zbyt wysoki próg watchdoga względem przerwy może opóźniać wykrycie nieaktualnego stanu."
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_1.komenda_joint1",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_1.komenda_joint2",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_1.jointstate_joint1",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_1.jointstate_joint2",
+      "value": "d"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_2.komenda_joint1",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_2.komenda_joint2",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_2.jointstate_joint1",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_2.jointstate_joint2",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_3.komenda_joint1",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_3.komenda_joint2",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_3.jointstate_joint1",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab06_robot_motion.próba_3.jointstate_joint2",
+      "value": "bd"
+    }
+  ],
+  "labNumber": 6,
+  "createdAtUtc": "2026-11-17T11:30:41.8929257Z",
+  "submissionId": "55d98dd82ffa4f60b796a47cfe5088f2",
+  "updatedAtUtc": "2026-12-17T11:13:11.6484099Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173358"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 14,
+    "elapsedSeconds": 2590865.756,
+    "lastEventAtUtc": "2026-12-17T11:12:45.5687961Z",
+    "firstEventAtUtc": "2026-11-17T11:31:39.8131063Z",
+    "playModeSeconds": 1240.833,
+    "playModeSessions": 3
+  },
+  "activityTimeline": [
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 6,
+      "timestampUtc": "2026-11-17T11:31:39.8131063Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 6,
+      "timestampUtc": "2026-11-17T11:31:53.8463466Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 6,
+      "timestampUtc": "2026-11-17T11:42:09.9106758Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:28:42.0846293Z",
+      "durationSeconds": 162.344
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:28:45.1497070Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_quitting",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:30:46.9600233Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:31:18.4856232Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:31:21.6471504Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:32:09.4325646Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:49:53.5759949Z",
+      "durationSeconds": 1064.144
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:50:07.3707031Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:50:21.7149616Z",
+      "durationSeconds": 14.345
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T10:50:26.2615753Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 6,
+      "timestampUtc": "2026-12-17T11:12:45.5687961Z",
+      "durationSeconds": 0
+    }
+  ]
+}
