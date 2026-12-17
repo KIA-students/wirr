@@ -1,0 +1,550 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S25a7b43dd9e34bb4bdc8a2660063d395",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173358"
+    },
+    {
+      "key": "variant.v1",
+      "value": "4"
+    },
+    {
+      "key": "variant.v2",
+      "value": "1"
+    },
+    {
+      "key": "variant.v3",
+      "value": "3"
+    },
+    {
+      "key": "variant.v4",
+      "value": "5"
+    },
+    {
+      "key": "variant.v5",
+      "value": "2"
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "cp30.scenario",
+      "value": "Inspekcja stanowiska: 3 elementy"
+    },
+    {
+      "key": "cp30.attempts",
+      "value": "6"
+    },
+    {
+      "key": "cp30.successes",
+      "value": "6"
+    },
+    {
+      "key": "table.lab08_trials.próba_1.czas_s",
+      "value": "61.170"
+    },
+    {
+      "key": "table.lab08_trials.próba_1.sukces",
+      "value": "TAK"
+    },
+    {
+      "key": "table.lab08_trials.próba_1.tryb_danych",
+      "value": "UNITY_EDITOR"
+    },
+    {
+      "key": "table.lab08_trials.próba_1.wariant",
+      "value": "A"
+    },
+    {
+      "key": "table.lab08_trials.próba_2.czas_s",
+      "value": "5.754"
+    },
+    {
+      "key": "table.lab08_trials.próba_2.sukces",
+      "value": "TAK"
+    },
+    {
+      "key": "table.lab08_trials.próba_2.tryb_danych",
+      "value": "UNITY_EDITOR"
+    },
+    {
+      "key": "table.lab08_trials.próba_2.wariant",
+      "value": "A"
+    },
+    {
+      "key": "table.lab08_trials.próba_3.czas_s",
+      "value": "3.222"
+    },
+    {
+      "key": "table.lab08_trials.próba_3.sukces",
+      "value": "TAK"
+    },
+    {
+      "key": "table.lab08_trials.próba_3.tryb_danych",
+      "value": "UNITY_EDITOR"
+    },
+    {
+      "key": "table.lab08_trials.próba_3.wariant",
+      "value": "A"
+    },
+    {
+      "key": "table.lab08_trials.próba_4.czas_s",
+      "value": "4.140"
+    },
+    {
+      "key": "table.lab08_trials.próba_4.sukces",
+      "value": "TAK"
+    },
+    {
+      "key": "table.lab08_trials.próba_4.tryb_danych",
+      "value": "UNITY_EDITOR"
+    },
+    {
+      "key": "table.lab08_trials.próba_4.wariant",
+      "value": "B"
+    },
+    {
+      "key": "table.lab08_trials.próba_5.czas_s",
+      "value": "2.555"
+    },
+    {
+      "key": "table.lab08_trials.próba_5.sukces",
+      "value": "TAK"
+    },
+    {
+      "key": "table.lab08_trials.próba_5.tryb_danych",
+      "value": "UNITY_EDITOR"
+    },
+    {
+      "key": "table.lab08_trials.próba_5.wariant",
+      "value": "B"
+    },
+    {
+      "key": "table.lab08_trials.próba_6.czas_s",
+      "value": "2.572"
+    },
+    {
+      "key": "table.lab08_trials.próba_6.sukces",
+      "value": "TAK"
+    },
+    {
+      "key": "table.lab08_trials.próba_6.tryb_danych",
+      "value": "UNITY_EDITOR"
+    },
+    {
+      "key": "table.lab08_trials.próba_6.wariant",
+      "value": "B"
+    },
+    {
+      "key": "cp35.median_s",
+      "value": "5.754"
+    },
+    {
+      "key": "cp35.source",
+      "value": "UNITY_EDITOR (zgłoszony przez program)"
+    },
+    {
+      "key": "cp45.before_s",
+      "value": "5.754"
+    },
+    {
+      "key": "cp45.after_s",
+      "value": "2.572"
+    },
+    {
+      "key": "table.lab08_comparison.przed_zmianą.mediana_czasu_s",
+      "value": "5.754"
+    },
+    {
+      "key": "table.lab08_comparison.przed_zmianą.sukcesy",
+      "value": "3"
+    },
+    {
+      "key": "table.lab08_comparison.przed_zmianą.uwagi",
+      "value": ""
+    },
+    {
+      "key": "table.lab08_comparison.po_zmianie.mediana_czasu_s",
+      "value": "2.572"
+    },
+    {
+      "key": "table.lab08_comparison.po_zmianie.sukcesy",
+      "value": "3"
+    },
+    {
+      "key": "table.lab08_comparison.po_zmianie.uwagi",
+      "value": ""
+    },
+    {
+      "key": "cp30.running",
+      "value": "true"
+    },
+    {
+      "key": "cp30.acceptance",
+      "value": "Sprawdzenie wszystkich wskazanych elementów stanowiska (3 elementy) i doprowadzenie inspekcji do widocznego zakończenia w przebiegu bazowym bez zmian w szablonie."
+    },
+    {
+      "key": "cp30.answer",
+      "value": "Konfiguracja: gotowy szablon inspekcji części bez dodatkowych modułów, tryb UNITY_EDITOR. Przebieg bazowy: zadanie ukończono, brak błędów, czas: A (61.170 s, 5.754 s, 3.222 s) oraz wariantu B (4.140 s, 2.555 s, 2.572 s). Wniosek na podstawie obserwacji: \ndemonstrator w konfiguracji bazowej pozwala przejść inspekcję 3 elementów i osiągnąć zakończenie."
+    }
+  ],
+  "labNumber": 8,
+  "createdAtUtc": "2026-12-16T14:59:28.4741196Z",
+  "submissionId": "6d9b7c7b55b549a79e1cca4f7233b136",
+  "updatedAtUtc": "2026-12-17T09:36:36.8384945Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173358"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 48,
+    "elapsedSeconds": 66964.146,
+    "lastEventAtUtc": "2026-12-17T09:35:59.1621405Z",
+    "firstEventAtUtc": "2026-12-16T14:59:55.0162937Z",
+    "playModeSeconds": 199.541,
+    "playModeSessions": 10
+  },
+  "activityTimeline": [
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T14:59:55.0162937Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=0",
+      "eventName": "dependency_install_started",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:00:08.7158272Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "checkpoint=3.0;state=completed",
+      "eventName": "task_step_changed",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:01:17.7367189Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "checkpoint=3.0;state=reopened",
+      "eventName": "task_step_changed",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:01:19.2468087Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:03:04.5727801Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:03:04.5814220Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:03:04.6062598Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:06:17.4446837Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:06:18.4262100Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:06:21.4495965Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:10:37.2463124Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:11:29.3950980Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:11:50.4686784Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:15:05.2848354Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "errors=1;warnings=0",
+      "eventName": "configuration_validated",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:16:17.9190670Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "enabled",
+      "eventName": "metrics_probe_toggled",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:20:46.5911630Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:21:21.6774805Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:30:07.4350747Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:30:14.8395780Z",
+      "durationSeconds": 7.405
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:30:19.7542216Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:30:26.3351239Z",
+      "durationSeconds": 6.581
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:30:46.4761916Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:30:55.3814634Z",
+      "durationSeconds": 8.905
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:35:56.6650297Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:36:08.9450496Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:36:35.2797313Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-16T15:38:16.1395590Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:12:01.9145030Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:12:01.9319701Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:12:05.5359269Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:13:25.3896331Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:13:36.4297532Z",
+      "durationSeconds": 11.042
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:14:02.8600428Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:14:04.6058575Z",
+      "durationSeconds": 1.747
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:18:10.1993203Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:18:18.9504655Z",
+      "durationSeconds": 8.753
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:18:21.7712500Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:19:31.1113413Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:19:33.8720430Z",
+      "durationSeconds": 2.762
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:19:36.2754671Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:19:40.9553745Z",
+      "durationSeconds": 4.68
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:19:48.2604521Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:20:54.4540279Z",
+      "durationSeconds": 66.187
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:20:55.8180450Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:22:17.2971209Z",
+      "durationSeconds": 81.479
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:24:47.3476506Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "local",
+      "eventName": "report_exported",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:24:51.4713400Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 8,
+      "timestampUtc": "2026-12-17T09:35:59.1621405Z",
+      "durationSeconds": 0
+    }
+  ]
+}
