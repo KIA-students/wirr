@@ -1,0 +1,567 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S25a7b43dd9e34bb4bdc8a2660063d395",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173358"
+    },
+    {
+      "key": "variant.v1",
+      "value": "4"
+    },
+    {
+      "key": "variant.v2",
+      "value": "1"
+    },
+    {
+      "key": "variant.v3",
+      "value": "3"
+    },
+    {
+      "key": "variant.v4",
+      "value": "5"
+    },
+    {
+      "key": "variant.v5",
+      "value": "2"
+    },
+    {
+      "key": "table.lab05_benchmark.a1.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.a2.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.a3.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.b1.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.b2.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.b3.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.c1.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.c2.fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab05_benchmark.c3.fps",
+      "value": ""
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "table.lab05_topology.baseline.meshfilter",
+      "value": "LOD 0"
+    },
+    {
+      "key": "table.lab05_topology.baseline.triangles",
+      "value": "768"
+    },
+    {
+      "key": "table.lab05_topology.baseline.submeshes",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_topology.baseline.material_slots",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_topology.baseline.boundary_edges",
+      "value": "b d"
+    },
+    {
+      "key": "table.lab05_topology.baseline.non_manifold",
+      "value": "b d"
+    },
+    {
+      "key": "table.lab05_topology.baseline.degenerate",
+      "value": "b d"
+    },
+    {
+      "key": "table.lab05_topology.baseline.q05",
+      "value": "b d"
+    },
+    {
+      "key": "table.lab05_topology.baseline.qmedian",
+      "value": "3,6"
+    },
+    {
+      "key": "table.lab05_topology.baseline.world_size_xyz",
+      "value": "b d"
+    },
+    {
+      "key": "table.lab05_formats.a.format",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.a.rozmiar",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.a.obiekty",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.a.vertices",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.a.triangles",
+      "value": "768"
+    },
+    {
+      "key": "table.lab05_formats.a.submesh",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.a.materiały",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.a.uv",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.a.hierarchia",
+      "value": "LOD 0"
+    },
+    {
+      "key": "table.lab05_formats.a.wymiary_ok",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab05_formats.b.triangles",
+      "value": "192"
+    },
+    {
+      "key": "table.lab05_formats.b.hierarchia",
+      "value": "LOD 1"
+    },
+    {
+      "key": "table.lab05_formats.b.submesh",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.b.format",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.b.rozmiar",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.b.obiekty",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.b.vertices",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.b.materiały",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.b.uv",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.b.wymiary_ok",
+      "value": "tak"
+    },
+    {
+      "key": "table.lab05_formats.c.triangles",
+      "value": "24"
+    },
+    {
+      "key": "table.lab05_formats.c.hierarchia",
+      "value": "LOD 2"
+    },
+    {
+      "key": "table.lab05_formats.c.submesh",
+      "value": "1"
+    },
+    {
+      "key": "table.lab05_formats.c.format",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.c.rozmiar",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.c.obiekty",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.c.vertices",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.c.materiały",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.c.uv",
+      "value": "bd"
+    },
+    {
+      "key": "table.lab05_formats.c.wymiary_ok",
+      "value": "tak"
+    },
+    {
+      "key": "cp30.source_format",
+      "value": "gotowy zasób siatki w scenie Unity; bez konwersji STEP"
+    },
+    {
+      "key": "cp30.triangles_before",
+      "value": "768"
+    },
+    {
+      "key": "cp30.triangles_after",
+      "value": "24"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "W LOD Group dla obiektu „Część demonstracyjna LOD” liczba trójkątów spada z 768 (LOD 0, 1 Sub Mesh) do 192\n (LOD 1, 1 Sub Mesh) oraz 24 (LOD 2, 1 Sub Mesh); pełna diagnostyka topologii (np. krawędzie brzegowe czy elementy\n non-manifold) nie była dostępna w benchmarku — brak danych. Wariant LOD 0 / LOD 1 zachowuje otwór, natomiast przy\n silnej redukcji do LOD 2 należy ocenić widoczność detalu w danym dystansie bez przypisywania zmianom siatki walidacji kolizji."
+    }
+  ],
+  "labNumber": 5,
+  "createdAtUtc": "2026-12-17T09:40:42.4374169Z",
+  "submissionId": "f4adc12a7d2a442ab56c9fe1c3d8b579",
+  "updatedAtUtc": "2026-12-17T10:24:22.4939904Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173358"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 43,
+    "elapsedSeconds": 2687.696,
+    "lastEventAtUtc": "2026-12-17T10:24:05.6030127Z",
+    "firstEventAtUtc": "2026-12-17T09:39:17.9074496Z",
+    "playModeSeconds": 994.393,
+    "playModeSessions": 9
+  },
+  "activityTimeline": [
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:39:17.9074496Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:39:52.5504672Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:41:33.3802314Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:41:42.1925055Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:42:40.8089326Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:45:05.6246612Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:45:17.0268659Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:45:31.5476288Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:45:54.4975429Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:46:05.7613430Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:46:08.4435943Z",
+      "durationSeconds": 2.682
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:46:22.5264964Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "course_sample_imported",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:46:22.5351302Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:46:22.5463097Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:46:36.9411650Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=0",
+      "eventName": "dependency_install_started",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:46:50.3307730Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:47:37.0739117Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:47:38.9230461Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:47:53.2186128Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "enabled",
+      "eventName": "metrics_probe_toggled",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:48:27.5674541Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:48:32.9167949Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:48:46.0491644Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:48:52.8519020Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:49:07.7670666Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:49:33.3502868Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:49:39.7695298Z",
+      "durationSeconds": 6.421
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:50:40.3945652Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:51:57.0951111Z",
+      "durationSeconds": 76.7
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:53:57.0544438Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:54:27.7896325Z",
+      "durationSeconds": 30.735
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:55:04.2075274Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:55:05.4133339Z",
+      "durationSeconds": 1.206
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:55:47.9036949Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:56:36.3145388Z",
+      "durationSeconds": 48.412
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T09:59:49.2996448Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T10:01:32.1858467Z",
+      "durationSeconds": 102.886
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T10:01:34.7773139Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T10:06:34.1695506Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T10:09:44.7584518Z",
+      "durationSeconds": 489.981
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T10:09:46.7302248Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T10:13:42.1024369Z",
+      "durationSeconds": 235.37
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T10:13:54.3347166Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 5,
+      "timestampUtc": "2026-12-17T10:24:05.6030127Z",
+      "durationSeconds": 0
+    }
+  ]
+}
