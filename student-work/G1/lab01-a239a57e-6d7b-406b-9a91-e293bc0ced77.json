@@ -1,0 +1,1287 @@
+{
+  "group": "G1",
+  "course": "Wirtualna i rozszerzona rzeczywistość",
+  "teamId": "S25a7b43dd9e34bb4bdc8a2660063d395",
+  "answers": [
+    {
+      "key": "variant.sum",
+      "value": "173358"
+    },
+    {
+      "key": "variant.v1",
+      "value": "4"
+    },
+    {
+      "key": "variant.v2",
+      "value": "1"
+    },
+    {
+      "key": "variant.v3",
+      "value": "3"
+    },
+    {
+      "key": "variant.v4",
+      "value": "5"
+    },
+    {
+      "key": "variant.v5",
+      "value": "2"
+    },
+    {
+      "key": "table.lab01_cp30_ab.a.mediana_fps",
+      "value": "258"
+    },
+    {
+      "key": "table.lab01_cp30_ab.a.mediana_ms",
+      "value": "3.57"
+    },
+    {
+      "key": "table.lab01_cp30_ab.b.mediana_fps",
+      "value": "250.7"
+    },
+    {
+      "key": "table.lab01_cp30_ab.b.mediana_ms",
+      "value": "3.99"
+    },
+    {
+      "key": "table.lab01_cpu_a.0.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.0.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.0.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.10000.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.10000.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.10000.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.25000.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.25000.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.25000.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.50000.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.50000.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.50000.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.100000.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.100000.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.100000.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.200000.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.200000.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.200000.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.400000.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.400000.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_a.400000.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.1.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.1.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.1.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.2.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.2.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.2.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.4.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.4.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.4.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.8.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.8.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.8.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.16.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.16.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.16.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.32.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.32.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_b.32.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.0.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.0.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.1024.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.1024.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.4096.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.4096.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.16384.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.16384.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.65536.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.65536.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.262144.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_cpu_c.262144.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.0.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.0.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.0.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.100.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.100.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.100.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.250.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.250.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.250.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.500.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.500.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.500.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.1000.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.1000.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.1000.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.2000.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.2000.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.2000.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.4000.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.4000.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_a.4000.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.1.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.1.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.2.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.2.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.4.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.4.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.8.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.8.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.16.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.16.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.32.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_b.32.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_60.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_60.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_60.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_70.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_70.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_70.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_80.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_80.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_80.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_90.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_90.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.0_90.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.1_00.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.1_00.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.1_00.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.1_20.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.1_20.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_gpu_d.1_20.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.0.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.0.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.0.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.25.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.25.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.25.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.50.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.50.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.50.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.100.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.100.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.100.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.200.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.200.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.200.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.400.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.400.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.400.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.800.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.800.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_a.800.delta_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0333.kroki_s",
+      "value": "30"
+    },
+    {
+      "key": "table.lab01_phy_c.0_0333.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0333.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0250.kroki_s",
+      "value": "40"
+    },
+    {
+      "key": "table.lab01_phy_c.0_0250.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0250.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0200.kroki_s",
+      "value": "50"
+    },
+    {
+      "key": "table.lab01_phy_c.0_0200.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0200.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0167.kroki_s",
+      "value": "60"
+    },
+    {
+      "key": "table.lab01_phy_c.0_0167.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0167.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0133.kroki_s",
+      "value": "75"
+    },
+    {
+      "key": "table.lab01_phy_c.0_0133.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0133.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0111.kroki_s",
+      "value": "90"
+    },
+    {
+      "key": "table.lab01_phy_c.0_0111.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_phy_c.0_0111.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_quest_performance.pc.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_quest_performance.pc.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_quest_performance.quest_standalone.mediana_fps",
+      "value": ""
+    },
+    {
+      "key": "table.lab01_quest_performance.quest_standalone.mediana_ms",
+      "value": ""
+    },
+    {
+      "key": "cp30.baseline_fps",
+      "value": "258"
+    },
+    {
+      "key": "cp30.baseline_frame_ms",
+      "value": "3.88"
+    },
+    {
+      "key": "basic.mode",
+      "value": "false"
+    },
+    {
+      "key": "table.lab01_cp30_baseline.próba_1.fps",
+      "value": "250,1"
+    },
+    {
+      "key": "table.lab01_cp30_baseline.próba_1.ms_klatka",
+      "value": "4,00"
+    },
+    {
+      "key": "table.lab01_cp30_baseline.próba_2.fps",
+      "value": "258,0"
+    },
+    {
+      "key": "table.lab01_cp30_baseline.próba_2.ms_klatka",
+      "value": "3,88"
+    },
+    {
+      "key": "table.lab01_cp30_baseline.próba_3.fps",
+      "value": "280"
+    },
+    {
+      "key": "table.lab01_cp30_baseline.próba_3.ms_klatka",
+      "value": "3,57"
+    },
+    {
+      "key": "table.lab01_cp30_ab.a.fps_1",
+      "value": "250,1"
+    },
+    {
+      "key": "table.lab01_cp30_ab.a.fps_2",
+      "value": "258,0"
+    },
+    {
+      "key": "table.lab01_cp30_ab.a.fps_3",
+      "value": "280"
+    },
+    {
+      "key": "table.lab01_cp30_ab.a.ms_1",
+      "value": "4"
+    },
+    {
+      "key": "table.lab01_cp30_ab.a.ms_2",
+      "value": "2,88"
+    },
+    {
+      "key": "table.lab01_cp30_ab.a.ms_3",
+      "value": "3,57"
+    },
+    {
+      "key": "table.lab01_cp30_ab.b.fps_1",
+      "value": "244,5"
+    },
+    {
+      "key": "table.lab01_cp30_ab.b.fps_2",
+      "value": "303,7"
+    },
+    {
+      "key": "table.lab01_cp30_ab.b.fps_3",
+      "value": "250,7"
+    },
+    {
+      "key": "table.lab01_cp30_ab.b.ms_1",
+      "value": "4,09"
+    },
+    {
+      "key": "table.lab01_cp30_ab.b.ms_2",
+      "value": "3,29"
+    },
+    {
+      "key": "table.lab01_cp30_ab.b.ms_3",
+      "value": "3,99"
+    },
+    {
+      "key": "cp30.answer",
+      "value": "scena wzorcowa vs bez Cube_1m i osi - Czy zmiana przekroczyła 5%?\n\nTak — zmiana czasu klatki przekroczyła 5% i wyniosła +11,76% (ok. +11,8%)."
+    }
+  ],
+  "labNumber": 1,
+  "createdAtUtc": "2026-10-19T11:33:20.8445418Z",
+  "submissionId": "98888011b27143baa56ca2f33d616875",
+  "updatedAtUtc": "2026-12-19T13:55:33.3923924Z",
+  "schemaVersion": "wirr-report/1.0",
+  "studentIndices": [
+    "173358"
+  ],
+  "submittedAtUtc": "",
+  "activitySummary": {
+    "eventCount": 79,
+    "elapsedSeconds": 5279067.558,
+    "lastEventAtUtc": "2026-12-19T13:55:28.1904796Z",
+    "firstEventAtUtc": "2026-10-19T11:31:00.6329001Z",
+    "playModeSeconds": 731.372,
+    "playModeSessions": 14
+  },
+  "activityTimeline": [
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-10-19T11:31:00.6329001Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-10-19T11:33:20.8768546Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-10-19T16:29:51.5551652Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 1,
+      "timestampUtc": "2026-10-19T16:54:27.1716496Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "local",
+      "eventName": "report_exported",
+      "labNumber": 1,
+      "timestampUtc": "2026-10-19T17:06:58.1539398Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "lab_selected",
+      "labNumber": 1,
+      "timestampUtc": "2026-10-20T11:12:33.8619552Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 1,
+      "timestampUtc": "2026-10-20T11:13:37.8202191Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-11-01T16:41:22.3245976Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-11-01T16:41:37.1369943Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_quitting",
+      "labNumber": 1,
+      "timestampUtc": "2026-11-02T18:06:30.4672937Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-11-17T11:29:51.1195150Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-11-17T11:30:25.8920047Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-17T10:59:54.4003601Z",
+      "durationSeconds": 568.139
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-17T10:59:56.0230118Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-17T11:00:38.4094212Z",
+      "durationSeconds": 42.385
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-17T11:00:46.7224900Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-17T11:01:07.7118629Z",
+      "durationSeconds": 20.988
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:18:35.6898569Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:20:36.0873043Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:39:43.5639572Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:40:07.6017119Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "missing_upm=2",
+      "eventName": "environment_auto_repair_requested",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:40:18.8767094Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=4",
+      "eventName": "dependency_install_started",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:40:18.8864614Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:40:25.5664112Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:41:07.9397799Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:41:07.9561141Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:41:11.3008870Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "manual",
+      "eventName": "environment_preflight_refreshed",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:41:24.2088791Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:41:43.1246198Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:41:43.1397287Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:41:46.0800806Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "success",
+      "eventName": "base_scene_prepared",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:41:55.4380257Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "enabled",
+      "eventName": "metrics_probe_toggled",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:42:00.5284726Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:46:15.2453940Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:46:17.5107870Z",
+      "durationSeconds": 2.264
+    },
+    {
+      "result": "success",
+      "eventName": "workspace_prepared",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:46:39.6598014Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:47:00.6083883Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T11:47:05.3863617Z",
+      "durationSeconds": 4.778
+    },
+    {
+      "result": "packages=4",
+      "eventName": "dependency_install_started",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:02:30.8116614Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "packages=4",
+      "eventName": "dependency_install_started",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:02:43.0346510Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:06:21.4047203Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:06:21.4184494Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:06:23.3498420Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:13:57.0789885Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:13:57.0927349Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:13:58.8906044Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:29:57.4767997Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:29:57.5070781Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:30:01.0622452Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:31:08.7512557Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:31:48.6367167Z",
+      "durationSeconds": 39.887
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:32:04.3927582Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:32:16.1192837Z",
+      "durationSeconds": 11.726
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:34:23.8383375Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:34:32.3299917Z",
+      "durationSeconds": 8.492
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:38:48.5526027Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:38:53.2220854Z",
+      "durationSeconds": 4.669
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:39:43.0481566Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T12:39:47.3045875Z",
+      "durationSeconds": 4.254
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:05:39.5569183Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:05:39.5788997Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:06:42.5083502Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:08:22.2151649Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:08:22.2349435Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:08:23.8814913Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:12:12.1074698Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "course_toolkit_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:12:12.1221970Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "unity_editor_context_loaded",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:12:13.8379427Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:17:01.7221113Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:17:09.2542505Z",
+      "durationSeconds": 7.535
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:41:46.6468132Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:41:53.1209184Z",
+      "durationSeconds": 6.476
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:42:10.6346998Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:42:14.7563099Z",
+      "durationSeconds": 4.121
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_entered",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:44:03.4234889Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "play_mode_exited",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:44:09.0811384Z",
+      "durationSeconds": 5.658
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:52:42.1451497Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ok",
+      "eventName": "report_opened",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:52:52.7003353Z",
+      "durationSeconds": 0
+    },
+    {
+      "result": "ready",
+      "eventName": "report_checked",
+      "labNumber": 1,
+      "timestampUtc": "2026-12-19T13:55:28.1904796Z",
+      "durationSeconds": 0
+    }
+  ]
+}
